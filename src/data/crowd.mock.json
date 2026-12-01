@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "1.0.0",
+  "mode": "DEMO DATA",
+  "disclaimer": {
+    "en": "DEMO DATA ONLY — Phase 1 includes no live telemetry, sensor integration, or real-time crowd tracking. Values below exist solely to validate Phase 2 data contracts.",
+    "hi": "केवल DEMO DATA — चरण 1 में कोई लाइव टेलीमेट्री, सेंसर एकीकरण या रीयल-टाइम भीड़ ट्रैकिंग सक्रिय नहीं है। नीचे दिए गए मान केवल चरण 2 डेटा संरचना के परीक्षण हेतु हैं।",
+    "mr": "फक्त DEMO DATA — टप्पा १ मध्ये कोणतीही लाइव्ह टेलिमेट्री किंवा रिअल-टाइम गर्दी मोजणी कार्यरत नाही. खालील नोंदी केवळ टप्पा २ च्या डेटा रचनेच्या तपासणीसाठी आहेत."
+  },
+  "zones": [
+    {
+      "placeId": "ramkund",
+      "badge": "DEMO DATA",
+      "sampleLevel": "elevated",
+      "isLive": false,
+      "source": "DEMO DATA — Static Phase 1 Schema Placeholder (Not Real-Time)",
+      "verifiedAt": null,
+      "status": "unverified_placeholder"
+    },
+    {
+      "placeId": "tapovan",
+      "badge": "DEMO DATA",
+      "sampleLevel": "moderate",
+      "isLive": false,
+      "source": "DEMO DATA — Static Phase 1 Schema Placeholder (Not Real-Time)",
+      "verifiedAt": null,
+      "status": "unverified_placeholder"
+    },
+    {
+      "placeId": "panchavati",
+      "badge": "DEMO DATA",
+      "sampleLevel": "moderate",
+      "isLive": false,
+      "source": "DEMO DATA — Static Phase 1 Schema Placeholder (Not Real-Time)",
+      "verifiedAt": null,
+      "status": "unverified_placeholder"
+    },
+    {
+      "placeId": "sadhugram",
+      "badge": "DEMO DATA",
+      "sampleLevel": "low",
+      "isLive": false,
+      "source": "DEMO DATA — Static Phase 1 Schema Placeholder (Not Real-Time)",
+      "verifiedAt": null,
+      "status": "unverified_placeholder"
+    },
+    {
+      "placeId": "kushavarta-kund",
+      "badge": "DEMO DATA",
+      "sampleLevel": "elevated",
+      "isLive": false,
+      "source": "DEMO DATA — Static Phase 1 Schema Placeholder (Not Real-Time)",
+      "verifiedAt": null,
+      "status": "unverified_placeholder"
+    }
+  ]
+}

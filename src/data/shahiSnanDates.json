@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "1.0.0",
+  "calendarNotice": {
+    "en": "Official 2027 Shahi (Amrit) Snan dates for Nashik and Trimbakeshwar must be confirmed against announcements from the Akhada Parishad, Panchang scholars, and the Nashik–Trimbakeshwar Simhastha Mela Authority. No date below is presented as officially finalized.",
+    "hi": "नासिक और त्र्यंबकेश्वर के लिए 2027 की आधिकारिक शाही (अमृत) स्नान तिथियों की पुष्टि अखाड़ा परिषद, पंचांग विद्वानों तथा नासिक-त्र्यंबकेश्वर सिंहस्थ मेला प्राधिकरण की घोषणा के अनुसार ही की जानी चाहिए। नीचे दी गई कोई भी प्रविष्टि अंतिम आधिकारिक तिथि नहीं है।",
+    "mr": "नाशिक आणि त्र्यंबकेश्वरमधील २०२७ च्या अधिकृत शाही (अमृत) स्नानाच्या तारखा आखाडा परिषद, पंचांग अभ्यासक आणि नाशिक-त्र्यंबकेश्वर सिंहस्थ मेळा प्राधिकरणाच्या घोषणेनुसारच निश्चित मानाव्या. खालील कोणतीही नोंद अंतिम अधिकृत तारीख म्हणून दिलेली नाही."
+  },
+  "occasions": [
+    {
+      "id": "dhwajarohan-inaugural",
+      "sequenceOrder": 1,
+      "locationScope": "both",
+      "title": {
+        "en": "Dhwajarohan & Simhastha Inauguration",
+        "hi": "ध्वजारोहण एवं सिंहस्थ शुभारंभ",
+        "mr": "ध्वजारोहण व सिंहस्थ प्रारंभ"
+      },
+      "traditionalContext": {
+        "en": "Ceremonial flag hoisting at Ramkund (Nashik) and Trimbakeshwar marking the astronomical entry of Brihaspati (Jupiter) into Simha Rashi and the formal opening of the Simhastha cycle.",
+        "hi": "गुरु (बृहस्पति) के सिंह राशि में प्रवेश के साथ रामकुंड (नासिक) एवं त्र्यंबकेश्वर में ध्वजारोहण के माध्यम से सिंहस्थ पर्व का पारंपरिक शुभारंभ।",
+        "mr": "गुरू ग्रहाच्या सिंह राशीतील प्रवेशानिमित्त रामकुंड (नाशिक) आणि त्र्यंबकेश्वर येथे ध्वजारोहणाने सिंहस्थ पर्वाचा पारंपरिक प्रारंभ."
+      },
+      "dateIso": null,
+      "dateDisplay": {
+        "en": "Pending Official Muhurat Notification",
+        "hi": "आधिकारिक मुहूर्त घोषणा प्रतीक्षित",
+        "mr": "अधिकृत मुहूर्त अधिसूचना प्रतीक्षित"
+      },
+      "source": "Awaiting Official Nashik–Trimbakeshwar Simhastha 2027 Gazette & Akhada Parishad Schedule",
+      "verifiedAt": null,
+      "status": "unverified_placeholder"
+    },
+    {
+      "id": "pratham-amrit-snan",
+      "sequenceOrder": 2,
+      "locationScope": "both",
+      "title": {
+        "en": "Pratham Shahi / Amrit Snan",
+        "hi": "प्रथम शाही / अमृत स्नान",
+        "mr": "प्रथम शाही / अमृत स्नान"
+      },
+      "traditionalContext": {
+        "en": "First major royal procession and ceremonial bath by the Akharas at Kushavarta Kund (Trimbakeshwar) and Ramkund (Nashik) following traditional order of precedence.",
+        "hi": "पारंपरिक क्रमानुसार कुशावर्त कुंड (त्र्यंबकेश्वर) एवं रामकुंड (नासिक) में अखाड़ों का प्रथम प्रमुख शाही स्नान एवं शोभायात्रा।",
+        "mr": "पारंपरिक क्रमानुसार कुशावर्त कुंड (त्र्यंबकेश्वर) व रामकुंड (नाशिक) येथे आखाड्यांचे पहिले प्रमुख शाही स्नान आणि मिरवणूक."
+      },
+      "dateIso": null,
+      "dateDisplay": {
+        "en": "2027 Date Pending Official Announcement",
+        "hi": "2027 तिथि आधिकारिक घोषणा प्रतीक्षित",
+        "mr": "२०२७ तारीख अधिकृत घोषणा प्रतीक्षित"
+      },
+      "source": "Awaiting Official Nashik–Trimbakeshwar Simhastha 2027 Gazette & Akhada Parishad Schedule",
+      "verifiedAt": null,
+      "status": "unverified_placeholder"
+    },
+    {
+      "id": "dwitiya-amrit-snan",
+      "sequenceOrder": 3,
+      "locationScope": "both",
+      "title": {
+        "en": "Dwitiya Shahi / Amrit Snan",
+        "hi": "द्वितीय शाही / अमृत स्नान",
+        "mr": "द्वितीय शाही / अमृत स्नान"
+      },
+      "traditionalContext": {
+        "en": "Second major Shahi Snan observance drawing widespread pilgrim participation along the Godavari ghats and Trimbakeshwar corridor.",
+        "hi": "गोदावरी घाटों और त्र्यंबकेश्वर परिक्षेत्र में व्यापक श्रद्धालु सहभागिता वाला द्वितीय प्रमुख शाही स्नान पर्व।",
+        "mr": "गोदावरीचे घाट आणि त्र्यंबकेश्वर परिसरात भाविकांच्या मोठ्या सहभागासह संपन्न होणारे दुसरे प्रमुख शाही स्नान पर्व."
+      },
+      "dateIso": null,
+      "dateDisplay": {
+        "en": "2027 Date Pending Official Announcement",
+        "hi": "2027 तिथि आधिकारिक घोषणा प्रतीक्षित",
+        "mr": "२०२७ तारीख अधिकृत घोषणा प्रतीक्षित"
+      },
+      "source": "Awaiting Official Nashik–Trimbakeshwar Simhastha 2027 Gazette & Akhada Parishad Schedule",
+      "verifiedAt": null,
+      "status": "unverified_placeholder"
+    },
+    {
+      "id": "tritiya-amrit-snan",
+      "sequenceOrder": 4,
+      "locationScope": "both",
+      "title": {
+        "en": "Tritiya Shahi / Amrit Snan",
+        "hi": "तृतीय शाही / अमृत स्नान",
+        "mr": "तृतीय शाही / अमृत स्नान"
+      },
+      "traditionalContext": {
+        "en": "Concluding major Shahi Snan milestone of the principal bathing season, subject to distinct Akhara schedules in Nashik and Trimbakeshwar.",
+        "hi": "प्रमुख स्नान काल का अंतिम मुख्य शाही स्नान पर्व, जो नासिक एवं त्र्यंबकेश्वर में अखाड़ों के निर्धारित क्रम के अनुसार संपन्न होता है।",
+        "mr": "प्रमुख स्नान काळातील तिसरे आणि मुख्य शाही स्नान पर्व, जे नाशिक व त्र्यंबकेश्वरमध्ये आखाड्यांच्या स्वतंत्र वेळापत्रकानुसार होते."
+      },
+      "dateIso": null,
+      "dateDisplay": {
+        "en": "2027 Date Pending Official Announcement",
+        "hi": "2027 तिथि आधिकारिक घोषणा प्रतीक्षित",
+        "mr": "२०२७ तारीख अधिकृत घोषणा प्रतीक्षित"
+      },
+      "source": "Awaiting Official Nashik–Trimbakeshwar Simhastha 2027 Gazette & Akhada Parishad Schedule",
+      "verifiedAt": null,
+      "status": "unverified_placeholder"
+    },
+    {
+      "id": "parva-snan-windows",
+      "sequenceOrder": 5,
+      "locationScope": "both",
+      "title": {
+        "en": "Auspicious Parva Snan Days (Purnima, Amavasya & Ekadashi)",
+        "hi": "अन्य पावन पर्व स्नान दिवस (पूर्णिमा, अमावस्या एवं एकादशी)",
+        "mr": "इतर मंगल पर्वणी स्नाने (पौर्णिमा, अमावस्या व एकादशी)"
+      },
+      "traditionalContext": {
+        "en": "Throughout the Simhastha year, lunar milestones offer quieter and spiritually resonant bathing windows for pilgrims seeking reflection outside peak Shahi Snan hours.",
+        "hi": "पूरे सिंहस्थ वर्ष के दौरान पूर्णिमा, अमावस्या और एकादशी जैसे पर्व श्रद्धालुओं को प्रमुख शाही स्नान के अतिरिक्त शांत एवं भक्तिपूर्ण स्नान का अवसर प्रदान करते हैं।",
+        "mr": "संपूर्ण सिंहस्थ वर्षभरात पौर्णिमा, अमावस्या आणि एकादशी यांसारख्या पर्वण्या भाविकांना मुख्य शाही स्नानाच्या गर्दीव्यतिरिक्त शांत व भक्तिमय स्नानाची संधी देतात."
+      },
+      "dateIso": null,
+      "dateDisplay": {
+        "en": "Full Panchang Schedule Pending Official Release",
+        "hi": "पूर्ण पंचांग सूची आधिकारिक प्रकाशन प्रतीक्षित",
+        "mr": "संपूर्ण पंचांग यादी अधिकृत प्रकाशनाच्या प्रतीक्षेत"
+      },
+      "source": "Awaiting Official Nashik–Trimbakeshwar Simhastha 2027 Gazette & Akhada Parishad Schedule",
+      "verifiedAt": null,
+      "status": "unverified_placeholder"
+    }
+  ]
+}

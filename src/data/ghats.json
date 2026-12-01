@@ -1,0 +1,171 @@
+{
+  "schemaVersion": "1.0.0",
+  "datasetNote": "Cultural and pilgrim reference profiles for Nashik and Trimbakeshwar sacred places. Operational 2027 coordinates and sector boundaries remain null until officially published.",
+  "places": [
+    {
+      "id": "ramkund",
+      "region": "nashik",
+      "category": "ghat",
+      "order": 1,
+      "name": {
+        "en": "Ramkund",
+        "hi": "रामकुंड",
+        "mr": "रामकुंड"
+      },
+      "subtitle": {
+        "en": "Sacred Bathing Tank on the Godavari, Panchavati",
+        "hi": "गोदावरी तट पर स्थित पावन स्नान कुंड, पंचवटी",
+        "mr": "गोदावरी तीरावरील पवित्र स्नानकुंड, पंचवटी"
+      },
+      "significance": {
+        "en": "The focal bathing ghat of Nashik's Simhastha Kumbh. Tradition associates this stepped tank on the Godavari riverfront with Lord Rama's stay in Panchavati, making it the heart of ritual snan and evening Godavari aarti.",
+        "hi": "नासिक सिंहस्थ कुंभ का प्रमुख पावन स्नान घाट। परंपरा के अनुसार गोदावरी तट का यह कुंड प्रभु श्रीराम के पंचवटी प्रवास से जुड़ा है और धार्मिक स्नान तथा संध्या गोदावरी आरती का केंद्र माना जाता है।",
+        "mr": "नाशिक सिंहस्थ कुंभाचे प्रमुख पवित्र स्नानस्थळ. परंपरेनुसार गोदावरी तीरावरील हे कुंड प्रभू श्रीरामांच्या पंचवटी वास्तव्याशी संबंधित मानले जाते आणि मंगल स्नान व संध्याकाळच्या गोदावरी आरतीचे मुख्य केंद्र आहे."
+      },
+      "pilgrimContext": {
+        "en": "Stone-stepped riverfront ghats surround the kund. During major Parva days, authorities typically regulate one-way pedestrian movement along the Godavari banks.",
+        "hi": "कुंड के चारों ओर प्राचीन पत्थर के घाट बने हैं। प्रमुख पर्व दिनों में प्रशासन द्वारा गोदावरी तट पर एकदिशा पैदल आवागमन की व्यवस्था की जाती है।",
+        "mr": "कुंडाभोवती प्राचीन दगडी घाट आहेत. प्रमुख पर्वणीच्या दिवशी प्रशासनाकडून गोदावरी काठावर एकेरी पादचारी मार्गाची व्यवस्था केली जाते."
+      },
+      "coordinates": {
+        "lat": null,
+        "lng": null
+      },
+      "source": "Maharashtra Cultural & Nashik District Gazetteer Reference (Operational 2027 coordinates pending official gazette)",
+      "verifiedAt": null,
+      "status": "tentative"
+    },
+    {
+      "id": "tapovan",
+      "region": "nashik",
+      "category": "sacred-precinct",
+      "order": 2,
+      "name": {
+        "en": "Tapovan",
+        "hi": "तपोवन",
+        "mr": "तपोवन"
+      },
+      "subtitle": {
+        "en": "Confluence of Godavari and Kapila",
+        "hi": "गोदावरी एवं कपिला नदी का संगम क्षेत्र",
+        "mr": "गोदावरी आणि कपिला नदीचा संगम परिसर"
+      },
+      "significance": {
+        "en": "Located downstream from Ramkund at the meeting of the Godavari and Kapila streams, Tapovan is revered as a quiet grove of austerity and meditation along the river corridor.",
+        "hi": "रामकुंड से आगे गोदावरी और कपिला धारा के संगम पर स्थित तपोवन को साधना, तपस्या और शांत नदी-तट दर्शन के लिए पावन माना जाता है।",
+        "mr": "रामकुंडाच्या पुढे गोदावरी व कपिला प्रवाहांच्या संगमावर वसलेले तपोवन हे साधना, तपश्चर्या आणि शांत नदीकिनारी दर्शनासाठी पवित्र मानले जाते."
+      },
+      "pilgrimContext": {
+        "en": "Historically hosts bathing ghats and pilgrim transit corridors linking central Panchavati with eastern Nashik encampment zones.",
+        "hi": "ऐतिहासिक रूप से यहाँ स्नान घाट और मध्य पंचवटी को पूर्वी नासिक शिविर क्षेत्रों से जोड़ने वाले तीर्थ मार्ग स्थित रहे हैं।",
+        "mr": "ऐतिहासिकदृष्ट्या येथे स्नानघाट तसेच मध्य पंचवटीला पूर्व नाशिकमधील निवास-निवास क्षेत्रांशी जोडणारे यात्रेकरू मार्ग आहेत."
+      },
+      "coordinates": {
+        "lat": null,
+        "lng": null
+      },
+      "source": "Maharashtra Cultural & Nashik District Gazetteer Reference (Operational 2027 coordinates pending official gazette)",
+      "verifiedAt": null,
+      "status": "tentative"
+    },
+    {
+      "id": "panchavati",
+      "region": "nashik",
+      "category": "sacred-precinct",
+      "order": 3,
+      "name": {
+        "en": "Panchavati",
+        "hi": "पंचवटी",
+        "mr": "पंचवटी"
+      },
+      "subtitle": {
+        "en": "Ancient Temple Quarter & Five Banyan Grove",
+        "hi": "प्राचीन मंदिर परिक्षेत्र एवं पंचवट स्थल",
+        "mr": "प्राचीन मंदिर परिसर आणि पंचवट क्षेत्र"
+      },
+      "significance": {
+        "en": "Situated on the northern bank of the Godavari, Panchavati encompasses Kalaram Temple, Sita Gufa, and Kapaleshwar Mahadev—forming the spiritual heritage fabric surrounding the bathing ghats.",
+        "hi": "गोदावरी के उत्तरी तट पर बसी पंचवटी में कालाराम मंदिर, सीता गुफा और कपालेश्वर महादेव जैसे प्राचीन तीर्थ स्थल समाहित हैं, जो घाटों के चारों ओर आध्यात्मिक परंपरा को जीवंत रखते हैं।",
+        "mr": "गोदावरीच्या उत्तर तीरावर वसलेल्या पंचवटीत काळाराम मंदिर, सीता गुहा आणि कपालेश्वर महादेव यांसारखी प्राचीन तीर्थस्थळे आहेत, जी घाटांच्या सभोवतालच्या आध्यात्मिक परंपरेचे केंद्र आहेत."
+      },
+      "pilgrimContext": {
+        "en": "Dense heritage lanes radiate from the riverfront toward temple courtyards; pedestrian-only heritage zones are generally enforced during high-footfall Simhastha days.",
+        "hi": "नदी तट से मंदिर प्रांगणों की ओर संकरी ऐतिहासिक गलियाँ जाती हैं; अधिक भीड़ वाले सिंहस्थ दिनों में यहाँ पैदल क्षेत्र घोषित किए जाते हैं।",
+        "mr": "नदीकाठापासून मंदिरांच्या प्रांगणांकडे जाणाऱ्या ऐतिहासिक गल्ल्या आहेत; गर्दीच्या सिंहस्थ दिवसांत येथे पादचारी क्षेत्र निश्चित केले जाते."
+      },
+      "coordinates": {
+        "lat": null,
+        "lng": null
+      },
+      "source": "Maharashtra Cultural & Nashik District Gazetteer Reference (Operational 2027 coordinates pending official gazette)",
+      "verifiedAt": null,
+      "status": "tentative"
+    },
+    {
+      "id": "sadhugram",
+      "region": "nashik",
+      "category": "encampment",
+      "order": 4,
+      "name": {
+        "en": "Sadhugram",
+        "hi": "साधुग्राम",
+        "mr": "साधुग्राम"
+      },
+      "subtitle": {
+        "en": "Traditional Akhara Encampment Precinct",
+        "hi": "पारंपरिक अखाड़ा शिविर परिक्षेत्र",
+        "mr": "पारंपरिक आखाडा निवास व शिबिर क्षेत्र"
+      },
+      "significance": {
+        "en": "The dedicated seasonal settlement established across Tapovan–Panchavati grounds where Vaishnava Akharas, Mahants, and monastic orders reside, conduct discourses, and prepare for Shahi Snan processions.",
+        "hi": "तपोवन-पंचवटी क्षेत्र में स्थापित होने वाला पारंपरिक शिविर नगर, जहाँ वैष्णव अखाड़े, संत-महंत और तपस्वी निवास करते हैं, सत्संग करते हैं तथा शाही स्नान शोभायात्रा की तैयारी करते हैं।",
+        "mr": "तपोवन-पंचवटी परिसरात उभारली जाणारी पारंपरिक साधु-नगरी, जिथे वैष्णव आखाडे, महंत आणि साधू वास्तव्य करतात, प्रवचने होतात व शाही स्नान मिरवणुकीची पूर्वतयारी होते."
+      },
+      "pilgrimContext": {
+        "en": "2027 sector layout, akhara allotments, and procession corridors await official notification from the Nashik Simhastha Mela Authority.",
+        "hi": "2027 के सेक्टर मानचित्र, अखाड़ा आवंटन और शोभायात्रा मार्ग नासिक सिंहस्थ मेला प्राधिकरण की आधिकारिक अधिसूचना की प्रतीक्षा में हैं।",
+        "mr": "२०२७ मधील सेक्टर आराखडा, आखाडा वाटप आणि मिरवणूक मार्ग नाशिक सिंहस्थ मेळा प्राधिकरणाच्या अधिकृत अधिसूचनेच्या प्रतीक्षेत आहेत."
+      },
+      "coordinates": {
+        "lat": null,
+        "lng": null
+      },
+      "source": "Traditional Simhastha Operational Structure — 2027 Sector Boundaries Pending Official Gazette",
+      "verifiedAt": null,
+      "status": "unverified_placeholder"
+    },
+    {
+      "id": "kushavarta-kund",
+      "region": "trimbakeshwar",
+      "category": "kund",
+      "order": 5,
+      "name": {
+        "en": "Kushavarta Kund",
+        "hi": "कुशावर्त कुंड",
+        "mr": "कुशावर्त कुंड"
+      },
+      "subtitle": {
+        "en": "Sacred Source Tank in Trimbakeshwar",
+        "hi": "त्र्यंबकेश्वर स्थित पावन उद्गम कुंड",
+        "mr": "त्र्यंबकेश्वर येथील पवित्र गोदावरी कुंड"
+      },
+      "significance": {
+        "en": "In the foothills of Brahmagiri beside the Trimbakeshwar Jyotirlinga, Kushavarta Kund is venerated as the point where the subterranean Godavari emerges visibly, serving as the sacred bathing site for Shaiva Akharas.",
+        "hi": "ब्रह्मगिरि की तलहटी और त्र्यंबकेश्वर ज्योतिर्लिंग के समीप स्थित कुशावर्त कुंड वह पावन स्थल है जहाँ गोदावरी का प्रवाह प्रकट माना जाता है और शैव अखाड़ों का प्रमुख शाही स्नान यहीं संपन्न होता है।",
+        "mr": "ब्रह्मगिरीच्या पायथ्याशी आणि त्र्यंबकेश्वर ज्योतिर्लिंगाजवळ स्थित कुशावर्त कुंड हे गोदावरीचे प्रकट रूप मानले जाते; शैव आखाड्यांचे पवित्र शाही स्नान येथे संपन्न होते."
+      },
+      "pilgrimContext": {
+        "en": "Compact stone enclosure nestled within the temple town; pilgrim entry slots and outer parking shuttles are coordinated separately from Nashik city ghats.",
+        "hi": "मंदिर नगर के मध्य स्थित पत्थर से घिरा सघन कुंड; यहाँ प्रवेश समय और बाहरी वाहन पार्किंग शटल व्यवस्था नासिक नगर के घाटों से पृथक संचालित होती है।",
+        "mr": "मंदिर नगरीत वसलेले हे सुबक दगडी कुंड आहे; येथील प्रवेश व्यवस्था व बाह्य वाहनतळ शटल सेवा नाशिक शहर घाटांपेक्षा स्वतंत्रपणे नियोजित केली जाते."
+      },
+      "coordinates": {
+        "lat": null,
+        "lng": null
+      },
+      "source": "Maharashtra Cultural & Trimbakeshwar Temple Town Reference (Operational 2027 coordinates pending official gazette)",
+      "verifiedAt": null,
+      "status": "tentative"
+    }
+  ]
+}

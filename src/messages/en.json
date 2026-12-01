@@ -1,0 +1,195 @@
+{
+  "meta": {
+    "siteTitle": "Simhastha Kumbh 2027 — Nashik & Trimbakeshwar",
+    "siteDescription": "A cultural and informational foundation for the Nashik–Trimbakeshwar Simhastha Kumbh Mela 2027 along the sacred Godavari.",
+    "snanTitle": "Snan Calendar Preview — Simhastha Kumbh 2027",
+    "snanDescription": "Phase 1 preview of traditional Simhastha bathing milestones with transparent verification status for Nashik and Trimbakeshwar.",
+    "guideTitle": "Pilgrim Guide & Roadmap — Simhastha Kumbh 2027",
+    "guideDescription": "Cultural preparation notes and Phase 2–3 utility roadmap for Nashik–Trimbakeshwar Simhastha Kumbh 2027 pilgrims."
+  },
+  "nav": {
+    "brand": "SIMHASTHA 2027",
+    "regionTag": "Nashik · Trimbakeshwar",
+    "home": "Home",
+    "sacredStory": "Sacred Story",
+    "sacredPlaces": "Sacred Places",
+    "snanCalendar": "Snan Calendar",
+    "pilgrimGuide": "Pilgrim Guide",
+    "menuOpen": "Open navigation menu",
+    "menuClose": "Close navigation menu",
+    "languageLabel": "Language"
+  },
+  "hero": {
+    "eyebrow": "Godavari Riverfront · Maharashtra",
+    "heading": "SIMHASTHA KUMBH 2027",
+    "subtitle": "Nashik – Trimbakeshwar, Maharashtra",
+    "description": "From Brahma Muhurta mist on stone ghats to evening diya light drifting on the Godavari — enter the twelve-year confluence of memory, river, and pilgrimage.",
+    "cta": "Explore the Sacred Journey",
+    "secondaryCta": "Snan Calendar Status",
+    "scrollCue": "Scroll to journey from dawn to diya night",
+    "sequenceModeProcedural": "Godavari Light Study · Live Procedural Canvas",
+    "sequenceModeFrames": "Godavari Archive Sequence",
+    "phases": {
+      "dawn": "01 · Brahma Muhurta · Pre-Dawn Stillness",
+      "morning": "02 · Pratah · First Sun on Ghat Stone",
+      "afternoon": "03 · Madhyahna · River Reflection",
+      "dusk": "04 · Godhuli · Lamps Along the Steps",
+      "night": "05 · Nisha · Diya Drift on the Godavari"
+    }
+  },
+  "sacredStory": {
+    "eyebrow": "Sacred Story",
+    "heading": "Three Currents of Simhastha",
+    "subheading": "Why Nashik and Trimbakeshwar gather once every twelve years along the headwaters and ghats of the Dakshin Ganga.",
+    "chapterPrefix": "Chapter",
+    "chapters": [
+      {
+        "id": "samudra-manthan",
+        "number": "01",
+        "sanskritTitle": "समुद्र मंथन",
+        "title": "Samudra Manthan",
+        "subtitle": "The Mythological Origin of the Kumbh",
+        "summary": "In Puranic tradition, Devas and Asuras churned the primordial Ocean of Milk (Kshira Sagara) in pursuit of Amrit, the nectar of immortality. As Dhanvantari emerged bearing the sacred kumbh, drops of the nectar fell upon four earthly tirthas—Prayagraj, Haridwar, Ujjain, and Nashik–Trimbakeshwar along the Godavari.",
+        "reflection": "The gathering commemorates not conquest, but renewal: stepping into flowing water to remember impermanence and shared spiritual heritage."
+      },
+      {
+        "id": "simhastha-cycle",
+        "number": "02",
+        "sanskritTitle": "सिंहस्थ चक्र",
+        "title": "The 12-Year Simhastha Cycle",
+        "subtitle": "Brihaspati in Simha Rashi",
+        "summary": "Among India's four Kumbh traditions, the Nashik–Trimbakeshwar congregation carries the name Simhastha because it occurs when Brihaspati (Jupiter) enters Simha Rashi (Leo) in traditional Jyotisha reckoning—returning to this sacred window roughly once every twelve years.",
+        "reflection": "While traditional astronomy sets the sacred cycle, exact ceremonial bathing dates are formally declared by Akhara leadership and Panchang authorities."
+      },
+      {
+        "id": "trimbakeshwar-jyotirlinga",
+        "number": "03",
+        "sanskritTitle": "त्र्यंबकेश्वर ज्योतिर्लिंग",
+        "title": "Trimbakeshwar Jyotirlinga",
+        "subtitle": "Source of the Godavari at Brahmagiri",
+        "summary": "Cradled beneath the basalt cliffs of Brahmagiri, Trimbakeshwar houses one of the twelve sacred Jyotirlingas. Here, Sage Gautama's penance is linked to the emergence of the Godavari—manifesting at Kushavarta Kund before flowing eastward toward Nashik's Ramkund and Panchavati.",
+        "reflection": "Together, Trimbakeshwar and Nashik unite Shaiva and Vaishnava monastic lineages across one continuous river valley."
+      }
+    ]
+  },
+  "sacredPlaces": {
+    "eyebrow": "Sacred Places",
+    "heading": "Ghats, Kunds & Living Precincts",
+    "subheading": "Foundational geography across Nashik's Godavari corridor and Trimbakeshwar's Brahmagiri foothills.",
+    "filters": {
+      "all": "All Locations",
+      "nashik": "Nashik",
+      "trimbakeshwar": "Trimbakeshwar"
+    },
+    "regions": {
+      "nashik": "Nashik Corridor",
+      "trimbakeshwar": "Trimbakeshwar Valley"
+    },
+    "categories": {
+      "ghat": "Bathing Ghat",
+      "sacred-precinct": "Sacred Precinct",
+      "encampment": "Akhara Encampment",
+      "kund": "Sacred Kund"
+    },
+    "labels": {
+      "pilgrimContext": "Pilgrim Context",
+      "coordinates": "Coordinates",
+      "coordinatesPending": "Pending official 2027 geo-verification (null)",
+      "source": "Reference",
+      "status": "Data Status"
+    }
+  },
+  "snanCalendar": {
+    "eyebrow": "Phase 1 Calendar Preview",
+    "heading": "Snan Calendar & Verification Status",
+    "subheading": "Traditional Simhastha bathing milestones structured ahead of official 2027 date announcements.",
+    "noticeTitle": "Official 2027 Dates Not Yet Confirmed Here",
+    "verifiedTag": "Integrity Guard Active",
+    "columns": {
+      "order": "Milestone",
+      "scope": "Region Scope",
+      "dateStatus": "Date Window",
+      "status": "Verification Status"
+    },
+    "scopes": {
+      "both": "Nashik & Trimbakeshwar",
+      "nashik": "Nashik",
+      "trimbakeshwar": "Trimbakeshwar"
+    },
+    "sourceLabel": "Source",
+    "verifiedAtLabel": "Verified At",
+    "unverifiedDate": "Unverified / Pending Official Gazette",
+    "backHome": "Return to Home",
+    "viewGuide": "Explore Pilgrim Guide"
+  },
+  "pilgrimGuide": {
+    "eyebrow": "Phase 1 Structured Preview",
+    "heading": "Pilgrim Guide & Platform Roadmap",
+    "subheading": "Foundational etiquette for Godavari riverfronts alongside transparent previews of Phase 2 and Phase 3 operational tools.",
+    "etiquetteTitle": "Riverfront Etiquette & Essential Preparation",
+    "etiquetteItems": [
+      {
+        "title": "Verify Official Notifications Before Travel",
+        "detail": "Confirm Shahi Snan timings, sector parking allocations, and pedestrian diversions strictly through official Nashik–Trimbakeshwar Mela Authority and district police bulletins."
+      },
+      {
+        "title": "Respect Godavari Water & Stone Ghats",
+        "detail": "Avoid soaps, plastics, and non-biodegradable offerings in Ramkund and Kushavarta Kund; keep stone steps clear for elders and incoming pilgrims."
+      },
+      {
+        "title": "Prepare for Long Pedestrian Walks",
+        "detail": "Major bathing days involve multi-kilometer pedestrian corridors between outer shuttle bays, Sadhugram, Panchavati, and the riverfront."
+      },
+      {
+        "title": "Observe Distinct Town Access",
+        "detail": "Nashik ghats and Trimbakeshwar's Kushavarta Kund sit roughly 28 km apart and follow separate crowd-regulation schedules."
+      }
+    ],
+    "roadmapTitle": "Upcoming Phase 2 & Phase 3 Utilities",
+    "roadmapSubtitle": "Out of scope in Phase 1 — intentionally deferred until verified municipal feeds and spatial datasets are ready.",
+    "roadmapItems": [
+      {
+        "phase": "Phase 2",
+        "title": "Interactive Ghat & Corridor Route Map",
+        "detail": "Vector wayfinding across Ramkund, Tapovan, Panchavati, Sadhugram, and Trimbakeshwar holding areas with verified walking distances."
+      },
+      {
+        "phase": "Phase 2",
+        "title": "Verified Snan & Akhara Procession Schedule",
+        "detail": "Live replacement of unverified placeholders once official Panchang and Mela Authority schedules are gazetted."
+      },
+      {
+        "phase": "Phase 2 / 3",
+        "title": "Crowd Advisory & Shuttle Interface",
+        "detail": "Structured zone advisory cards driven by authorized feeds—currently represented only by static DEMO DATA schema checks below."
+      },
+      {
+        "phase": "Phase 3",
+        "title": "Offline PWA Pilgrim Companion & Emergency HUD",
+        "detail": "Low-connectivity service worker caching, medical post locators, and verified helpline directories."
+      }
+    ],
+    "demoSectionTitle": "Phase 2 Schema Contract Preview (crowd.mock.json)",
+    "demoBadge": "DEMO DATA",
+    "demoLevels": {
+      "low": "Sample: Quiet",
+      "moderate": "Sample: Moderate",
+      "elevated": "Sample: Elevated"
+    },
+    "notLiveNote": "Static Phase 1 placeholder — not real-time tracking"
+  },
+  "status": {
+    "unverified_placeholder": "Unverified Placeholder",
+    "tentative": "Tentative Reference",
+    "official": "Official Confirmed"
+  },
+  "footer": {
+    "identity": "SIMHASTHA KUMBH 2027",
+    "subtitle": "Nashik – Trimbakeshwar Cultural & Informational Foundation · Phase 1",
+    "navigationTitle": "Navigation",
+    "languageTitle": "Language",
+    "disclaimerTitle": "Independent Informational Prototype",
+    "disclaimer": "This platform is an independent cultural and informational prototype built for Phase 1 exploration. It is not an official government portal. All 2027 Shahi Snan dates, traffic plans, medical points, and administrative advisories must be verified with the Nashik–Trimbakeshwar Simhastha Mela Authority and Maharashtra Government notices.",
+    "phaseTag": "Phase 1 · Restrained Editorial Foundation"
+  }
+}
