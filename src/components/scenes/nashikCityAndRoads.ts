@@ -179,7 +179,7 @@ export function createNashikCityAndRoads(
     })
   );
 
-  // Define authentic Nashik urban clusters (avoiding sacred riverfront zone [-28..28, -54..-22])
+  // Define authentic Nashik urban clusters (preserving clear central Godavari & Hero riverfront sightline)
   const urbanDistricts: {
     cx: number;
     cz: number;
@@ -189,13 +189,13 @@ export function createNashikCityAndRoads(
     maxH: number;
     count: number;
   }[] = [
-    { cx: -24, cz: -14, rx: 14, rz: 8, minH: 5.5, maxH: 13.5, count: 44 },  // Gangapur Road
-    { cx: -6, cz: -8, rx: 12, rz: 8, minH: 5.0, maxH: 12.0, count: 38 },    // College Road
-    { cx: 18, cz: 10, rx: 14, rz: 10, minH: 5.5, maxH: 13.0, count: 42 },   // Govind Nagar / Mumbai Naka
-    { cx: 30, cz: 32, rx: 16, rz: 12, minH: 4.5, maxH: 10.5, count: 42 },   // Indira Nagar
-    { cx: 2, cz: 36, rx: 16, rz: 10, minH: 4.0, maxH: 9.5, count: 36 },     // Pathardi Phata
-    { cx: -40, cz: -20, rx: 14, rz: 12, minH: 3.8, maxH: 7.5, count: 32 },  // Satpur Belt
-    { cx: 68, cz: 26, rx: 18, rz: 14, minH: 4.0, maxH: 8.5, count: 40 },    // Nashik Road Urban Belt
+    { cx: -52, cz: -66, rx: 14, rz: 10, minH: 5.5, maxH: 13.5, count: 44 }, // Gangapur Road
+    { cx: -32, cz: -74, rx: 14, rz: 8, minH: 5.0, maxH: 12.0, count: 38 },  // College Road
+    { cx: 52, cz: 16, rx: 14, rz: 10, minH: 5.5, maxH: 13.0, count: 42 },   // Govind Nagar / Mumbai Naka
+    { cx: 36, cz: 42, rx: 16, rz: 10, minH: 4.5, maxH: 10.5, count: 42 },   // Indira Nagar
+    { cx: 2, cz: 46, rx: 16, rz: 8, minH: 4.0, maxH: 9.5, count: 36 },      // Pathardi Phata
+    { cx: -54, cz: -18, rx: 14, rz: 10, minH: 3.8, maxH: 7.5, count: 32 },  // Satpur Belt
+    { cx: 74, cz: 26, rx: 18, rz: 14, minH: 4.0, maxH: 8.5, count: 40 },    // Nashik Road Urban Belt
   ];
 
   const densityScale = isUltra ? 1.0 : 0.52;
@@ -217,8 +217,8 @@ export function createNashikCityAndRoads(
       const x = dist.cx + rx;
       const z = dist.cz + rz;
 
-      // Stay clear of Godavari channel & sacred Panchavati banks
-      if (z > -54 && z < -20 && x > -34 && x < 34) continue;
+      // Stay clear of Godavari channel & central Ramkund-Hero sightline
+      if (z > -60 && z < 32 && x > -44 && x < 44) continue;
       const groundY = sampleSahyadriElevation(x, z);
       if (groundY < 0.25) continue;
 
