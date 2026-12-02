@@ -2,22 +2,28 @@
   "meta": {
     "siteTitle": "Simhastha Kumbh 2027 — Nashik & Trimbakeshwar",
     "siteDescription": "A cultural and informational foundation for the Nashik–Trimbakeshwar Simhastha Kumbh Mela 2027 along the sacred Godavari.",
-    "snanTitle": "Snan Calendar Preview — Simhastha Kumbh 2027",
-    "snanDescription": "Phase 1 preview of traditional Simhastha bathing milestones with transparent verification status for Nashik and Trimbakeshwar.",
-    "guideTitle": "Pilgrim Guide & Roadmap — Simhastha Kumbh 2027",
-    "guideDescription": "Cultural preparation notes and Phase 2–3 utility roadmap for Nashik–Trimbakeshwar Simhastha Kumbh 2027 pilgrims."
+    "snanTitle": "Snan Calendar & Akhada Traditions — Simhastha Kumbh 2027",
+    "snanDescription": "Structured preview of traditional Simhastha bathing milestones and Akhada traditions with transparent verification status for Nashik and Trimbakeshwar.",
+    "guideTitle": "Pilgrim Guide & Orientation — Simhastha Kumbh 2027",
+    "guideDescription": "Entry-point orientation, persistent preparation checklist, and riverfront etiquette for Nashik–Trimbakeshwar Simhastha Kumbh 2027 pilgrims."
   },
   "nav": {
     "brand": "SIMHASTHA 2027",
     "regionTag": "Nashik · Trimbakeshwar",
     "home": "Home",
     "sacredStory": "Sacred Story",
-    "sacredPlaces": "Sacred Places",
+    "sacredPlaces": "Sacred Route",
     "snanCalendar": "Snan Calendar",
     "pilgrimGuide": "Pilgrim Guide",
     "menuOpen": "Open navigation menu",
     "menuClose": "Close navigation menu",
-    "languageLabel": "Language"
+    "languageLabel": "Language",
+    "menuLabel": "Menu",
+    "roadRoute3d": "3D Road Route",
+    "liveMapLink": "3D Map",
+    "snanDatesLink": "Snan Dates",
+    "helplineLink": "Helpline",
+    "tour3dLink": "3D Tour"
   },
   "hero": {
     "eyebrow": "Godavari Riverfront · Maharashtra",
@@ -27,15 +33,29 @@
     "cta": "Explore the Sacred Journey",
     "secondaryCta": "Snan Calendar Status",
     "scrollCue": "Scroll to journey from dawn to diya night",
-    "sequenceModeProcedural": "Godavari Light Study · Live Procedural Canvas",
-    "sequenceModeFrames": "Godavari Archive Sequence",
+    "scrollToEnter": "Scroll to Enter",
+    "scrollCaption": "Where the Godavari Meets Eternity",
+    "scrollCaptionSub": "From stone ghat steps at first light to floating diyas under night stars — witness a sacred valley shaped by twelve-year memory.",
+    "sequenceModeWebGL": "Godavari 3D World · Procedural WebGL",
+    "sequenceModeLite": "Lite Mode · Static Godavari Canvas",
     "phases": {
       "dawn": "01 · Brahma Muhurta · Pre-Dawn Stillness",
       "morning": "02 · Pratah · First Sun on Ghat Stone",
       "afternoon": "03 · Madhyahna · River Reflection",
       "dusk": "04 · Godhuli · Lamps Along the Steps",
       "night": "05 · Nisha · Diya Drift on the Godavari"
-    }
+    },
+    "minimalSubtitle": "Nashik · Trimbakeshwar",
+    "minimalCta": "Begin Darshan",
+    "minimalTitle": "Simhastha Kumbh 2027",
+    "primaryMapCta": "Open Live 3D Map",
+    "secondarySnanCta": "2027 Snan Dates",
+    "heroControlsAria": "Hero riverfront controls",
+    "dayMode": "Day",
+    "aartiMode": "Aarti",
+    "audioPlay": "Play river soundscape",
+    "audioMute": "Mute river soundscape",
+    "primaryJourneyCta": "Explore 3D Journey"
   },
   "sacredStory": {
     "eyebrow": "Sacred Story",
@@ -73,9 +93,9 @@
     ]
   },
   "sacredPlaces": {
-    "eyebrow": "Sacred Places",
-    "heading": "Ghats, Kunds & Living Precincts",
-    "subheading": "Foundational geography across Nashik's Godavari corridor and Trimbakeshwar's Brahmagiri foothills.",
+    "eyebrow": "Nashik–Trimbak 3D Explorer",
+    "heading": "Valley, Highways & Ancient Heritage",
+    "subheading": "Interactive 3D view connecting Brahmagiri's Godavari origin, ancient temples, highways, and city hubs.",
     "filters": {
       "all": "All Locations",
       "nashik": "Nashik",
@@ -92,19 +112,52 @@
       "kund": "Sacred Kund"
     },
     "labels": {
-      "pilgrimContext": "Pilgrim Context",
+      "pilgrimContext": "Visitor Notes & Context",
       "coordinates": "Coordinates",
-      "coordinatesPending": "Pending official 2027 geo-verification (null)",
+      "coordinatesPending": "Nashik · Trimbak Corridor",
       "source": "Reference",
       "status": "Data Status"
     }
   },
+  "routeMap": {
+    "diagramAriaLabel": "Interactive 3D map connecting Brahmagiri and Kushavarta Kund in Trimbakeshwar with Panchavati, Ramkund, Tapovan, and highway corridors across Nashik",
+    "schematicBadge": "Interactive 3D Valley & City",
+    "distanceNote": "Nashik – Trimbakeshwar Valley Corridor",
+    "trimbakeshwarZone": "Trimbakeshwar Corridor",
+    "nashikZone": "Nashik Godavari Cluster",
+    "simulatedCrowdLabel": "Simulated Crowd Status",
+    "demoBadge": "DEMO DATA"
+  },
+  "snanTimeline": {
+    "eyebrow": "Sacred Milestones & Orders",
+    "heading": "Official 2026–2028 Snan Dates",
+    "subheading": "Traditional Simhastha bathing milestones alongside historically grounded Akhada overviews — zero 2027 dates or timings invented.",
+    "scrollHint": "Scroll down to traverse the timeline",
+    "fullCalendarLink": "Open Full Snan Calendar",
+    "akhadasEyebrow": "Monastic Lineages",
+    "akhadasHeading": "Traditional Akhada Traditions",
+    "akhadasSubheading": "Respected Shaiva, Vaishnava, Udasin, and Nirmal monastic traditions associated with Nashik and Trimbakeshwar.",
+    "akhadasFilter": {
+      "all": "All Traditions",
+      "nashik": "Nashik Center",
+      "trimbakeshwar": "Trimbakeshwar Center",
+      "both": "Both Centers"
+    },
+    "centers": {
+      "nashik": "Nashik (Ramkund / Sadhugram)",
+      "trimbakeshwar": "Trimbakeshwar (Kushavarta)",
+      "both": "Nashik & Trimbakeshwar"
+    },
+    "roleLabel": "Traditional Snan Context",
+    "timingNoteLabel": "2027 Schedule Status",
+    "helplinesHeading": "24x7 Verified Helplines"
+  },
   "snanCalendar": {
-    "eyebrow": "Phase 1 Calendar Preview",
-    "heading": "Snan Calendar & Verification Status",
-    "subheading": "Traditional Simhastha bathing milestones structured ahead of official 2027 date announcements.",
-    "noticeTitle": "Official 2027 Dates Not Yet Confirmed Here",
-    "verifiedTag": "Integrity Guard Active",
+    "eyebrow": "Official 2026–2028 Schedule",
+    "heading": "Simhastha Snan Calendar & Akhada Traditions",
+    "subheading": "Published official 2026–2028 Simhastha Kumbh dates alongside traditional Akhada lineages — zero invented timings or crowd figures.",
+    "noticeTitle": "Verified 2026–2028 Dates Published · Clock Windows Subject to Notice",
+    "verifiedTag": "Official Schedule",
     "columns": {
       "order": "Milestone",
       "scope": "Region Scope",
@@ -120,12 +173,326 @@
     "verifiedAtLabel": "Verified At",
     "unverifiedDate": "Unverified / Pending Official Gazette",
     "backHome": "Return to Home",
-    "viewGuide": "Explore Pilgrim Guide"
+    "viewGuide": "Explore Pilgrim Guide",
+    "filtersAria": "Filter Snan dates by category",
+    "filters": {
+      "all": "All",
+      "amrit_snan": "Amrit Snan",
+      "parva_snan": "Parva Snan"
+    },
+    "categories": {
+      "milestone": "Milestone",
+      "amrit_snan": "Amrit Snan",
+      "parva_snan": "Parva Snan"
+    },
+    "badges": {
+      "completed": "Completed",
+      "nextUpcoming": "Next Upcoming"
+    },
+    "crowdDemoNote": "Crowd Previews: SIMULATED DEMO DATA"
+  },
+  "hud": {
+    "dockAriaLabel": "Smart Pilgrim Utilities Dock",
+    "ghatStatusBtn": "Ghat Status",
+    "routesBtn": "3D Routes",
+    "twinBtn": "3D Twin",
+    "demoPill": "DEMO",
+    "emergencyBtn": "Emergency & Help",
+    "quality": {
+      "buttonLabel": "Quality",
+      "closeFpsAria": "Hide FPS counter",
+      "panelTitle": "Graphics & Motion Quality",
+      "autoTunedNote": "Real-time FPS tuner adjusted rendering tier automatically",
+      "modes": {
+        "auto": "Auto",
+        "ultra": "Ultra",
+        "balanced": "Balanced",
+        "lite": "Lite"
+      },
+      "modeDescriptions": {
+        "auto": "Adapts dynamically from real-time frame rate",
+        "ultra": "Bloom, 260 diyas, 800 embers & full shader waves",
+        "balanced": "140 diyas, 400 embers & additive glow (no bloom)",
+        "lite": "Disables 3D WebGL & scroll pinning for battery/low-end"
+      }
+    },
+    "atmosphere": {
+      "buttonAria": "Open Atmosphere and Time-of-Day lighting controls",
+      "panelTitle": "Atmosphere",
+      "closeBtn": "Close",
+      "scrollSync": "Scroll Sync",
+      "scrollSyncShort": "Scroll Sync",
+      "activeTag": "Synced",
+      "resumeSyncTag": "Resume",
+      "scrubberLabel": "Drag to adjust lighting",
+      "presets": {
+        "dawn": "Dawn",
+        "noon": "Noon",
+        "sunset": "Sunset",
+        "mahaAarti": "Maha Aarti"
+      }
+    },
+    "audio": {
+      "buttonLabel": "Soundscape",
+      "panelTitle": "Soundscape",
+      "settingsAria": "Open Soundscape volume and layers",
+      "closeBtn": "Close",
+      "soundOn": "Sound On",
+      "soundOff": "Sound Off",
+      "enableBtn": "Enable",
+      "muteBtn": "Mute",
+      "volumeLabel": "Volume",
+      "spatialLabel": "3D Spatial Audio (Headphones)",
+      "spatialOn": "HRTF On",
+      "spatialOff": "Stereo",
+      "shortcutHint": "Tip: Press M anytime to toggle river soundscape.",
+      "layers": {
+        "river": "Godavari Flow",
+        "birds": "Morning Birds",
+        "bells": "Temple Bells",
+        "mahaAarti": "Maha Aarti & Shankh"
+      },
+      "playAria": "Play soundscape audio",
+      "pauseAria": "Mute soundscape audio"
+    },
+    "saarthi": {
+      "buttonShort": "Saarthi",
+      "buttonAria": "Open Kumbh Saarthi Voice and AI Concierge",
+      "panelTitle": "Kumbh Saarthi",
+      "subtitle": "Grounded EN / HI / MR Pilgrim & 3D World Concierge",
+      "greeting": "Namaste. Ask about Nashik–Trimbakeshwar ghats, Shahi Snan verification, or command me to fly the 3D camera, shift lighting, or float a diya.",
+      "voiceOutOn": "Voice On",
+      "voiceOutOff": "Voice Off",
+      "closeBtn": "Close",
+      "thinking": "Consulting grounded Simhastha records...",
+      "inputPlaceholder": "Ask or command (e.g. Ramkund in Maha Aarti)...",
+      "sendBtn": "Send",
+      "micStartAria": "Speak in English, Hindi, or Marathi",
+      "micStopAria": "Stop listening",
+      "micUnsupported": "Voice input unsupported in this browser — type below",
+      "micFallbackNote": "Microphone unavailable or permission declined — please type your question or choose a prompt.",
+      "modes": {
+        "ai": "Gemini AI",
+        "grounded-local": "Grounded Data"
+      },
+      "prompts": {
+        "ramkundAarti": "Show Ramkund in Maha Aarti",
+        "trimbakSunset": "Fly to Trimbakeshwar Sunset",
+        "railCorridor": "Nashik Road 3D Rail routes",
+        "crowdTwin": "Simulate Crowd Flow Twin",
+        "offerDiya": "Offer a Diya for Peace",
+        "snanDates": "2027 Shahi Snan dates?",
+        "emergency": "Emergency helplines"
+      },
+      "actionBadges": {
+        "focus_ghat": "3D Camera Focus",
+        "return_to_journey": "Return to Journey",
+        "set_time_of_day": "Lighting Shifted",
+        "offer_diya": "Diya Released",
+        "open_hud_panel": "Panel Opened",
+        "navigate_section": "Navigated",
+        "open_route_explorer": "3D Route Explorer",
+        "simulate_crowd_twin": "Crowd Flow Twin"
+      }
+    },
+    "offerDiya": {
+      "buttonAria": "Offer a Diya onto the Godavari",
+      "dockShortLabel": "Offer Diya",
+      "eyebrow": "Sacred River Offering",
+      "title": "Offer a Diya",
+      "subtitle": "Release an earthen diya with an optional quiet sankalp or prayer onto the waters of the Godavari.",
+      "closeBtn": "Close",
+      "wishLabel": "Optional wish or sankalp",
+      "wishPlaceholder": "Write a quiet prayer or sankalp (optional)...",
+      "presetsLabel": "Traditional blessings (tap to fill)",
+      "presets": {
+        "peace": "Peace & Well-being",
+        "harmony": "Family Harmony",
+        "gratitude": "Gratitude to Maa Godavari"
+      },
+      "streamStatus": {
+        "connecting": "Connecting Live River",
+        "live": "Live River Stream",
+        "broadcast": "Local Tab Sync",
+        "reconnecting": "Reconnecting Stream",
+        "offline": "Community Hidden"
+      },
+      "shareWishToggle": "Share wish on live river",
+      "shareWishPublicNote": "Your brief moderated sankalp drifts visibly with fellow pilgrims.",
+      "shareWishPrivateNote": "Your prayer stays private in your own browser only.",
+      "showOthersToggle": "Show Others' Diyas",
+      "showOthersNote": "Display gentle saffron-rose diyas released by fellow pilgrims.",
+      "rateLimitNotice": "Waiting a brief moment before sharing publicly again — offered locally.",
+      "communityArrivedWithWish": "Fellow pilgrim: “{wish}”",
+      "communityArrivedAnon": "A fellow pilgrim gently set a diya adrift.",
+      "soundHint": "Audio is paused — turn on Soundscape for temple bells & river ambience.",
+      "enableSoundBtn": "Enable Sound",
+      "floatCta": "Float Diya on Godavari",
+      "cooldownBtn": "Gently releasing...",
+      "yourOfferings": "Your Offerings ({count})",
+      "clearHistory": "Clear History",
+      "emptyHistory": "No personal diyas offered in this browser yet.",
+      "silentPrayerLabel": "Silent prayer",
+      "offeredConfirmation": "Your diya gently meets the current of the Godavari.",
+      "finaleEyebrow": "Maha Aarti Evening Offering",
+      "finaleHeading": "Set a Diya Adrift on the Sacred Godavari",
+      "finaleBody": "Inscribe a brief personal prayer or release a quiet flame into the 3D riverfront sanctuary as temple bells echo across the ghats.",
+      "finaleCta": "Offer a Diya"
+    },
+    "crowdDrawer": {
+      "title": "Simulated Ghat Crowd Status",
+      "demoBannerTitle": "DEMO DATA — SIMULATED PREVIEW",
+      "demoBannerBody": "All figures below are deterministic simulation presets for Phase 2 UI evaluation. No live sensors or real-time crowd feeds are connected.",
+      "simulatorLabel": "Demo Simulator Presets",
+      "presets": {
+        "normal": "Normal Flow",
+        "ramkund_surge": "Ramkund Surge",
+        "peak_snan": "Peak Snan Simulation"
+      },
+      "rationale": {
+        "normal_rationale": "Balanced footfall simulated across Nashik and Trimbakeshwar. Tapovan and Sadhugram remain the calmest zones.",
+        "ramkund_surge_rationale": "Simulated surge at Ramkund triggers diversion guidance toward calmer Nashik ghats at Tapovan and Sadhugram.",
+        "peak_snan_rationale": "Simulated peak bathing pressure across primary kunds; staggered arrival and holding-zone waiting at Sadhugram or Tapovan recommended."
+      },
+      "recommendedTitle": "Suggested Calmer Alternatives (Simulated)",
+      "closeBtn": "Close",
+      "levels": {
+        "calm": "Calm",
+        "moderate": "Moderate",
+        "high": "High",
+        "diverted": "Diverted"
+      }
+    },
+    "emergencyDrawer": {
+      "title": "Emergency & Pilgrim Assistance",
+      "subtitle": "Verified universal Indian emergency helplines alongside reserved slots for official 2027 Mela numbers.",
+      "universalTitle": "Verified National Helplines (Tap to Call)",
+      "kumbhSlotsTitle": "2027 Simhastha Dedicated Helplines",
+      "safetyNote": "Save emergency contacts offline and agree on a landmark meeting point away from main bathing steps before entering crowded corridors.",
+      "closeBtn": "Close",
+      "helplines": [
+        {
+          "number": "112",
+          "label": "National Emergency (ERSS)",
+          "desc": "Unified police, medical, and disaster response across Maharashtra"
+        },
+        {
+          "number": "108",
+          "label": "Emergency Ambulance",
+          "desc": "24×7 state medical emergency and hospital transport"
+        },
+        {
+          "number": "100",
+          "label": "Police Control Room",
+          "desc": "Law enforcement and local distress assistance"
+        },
+        {
+          "number": "101",
+          "label": "Fire & Rescue Services",
+          "desc": "Fire emergency and riverfront rescue coordination"
+        }
+      ],
+      "officialSlots": [
+        {
+          "title": "Nashik–Trimbakeshwar Kumbh Control Room",
+          "status": "Pending Official 2027 Announcement"
+        },
+        {
+          "title": "Sector Medical & Lost-and-Found Camps",
+          "status": "Pending Official 2027 Announcement"
+        }
+      ]
+    },
+    "dockAria": "Spatial Command Capsule",
+    "fpsLabel": "FPS",
+    "capsule": {
+      "darshan": "Darshan",
+      "diya": "Offer Diya",
+      "explore": "Explore"
+    }
+  },
+  "ghatFocus": {
+    "tourBtn": "3D Ghat Tour",
+    "exploreIn3d": "Explore in 3D",
+    "returnToJourney": "Return to Journey",
+    "previousSite": "Previous",
+    "nextSite": "Next Sacred Site",
+    "orbitHint": "Drag lightly to look around · Esc to return",
+    "pinAria": "Focus 3D camera on {name}",
+    "switcherAria": "Switch 3D Ghat Focus",
+    "shortLabels": {
+      "ramkund": "Ramkund",
+      "panchavati": "Panchavati",
+      "tapovan": "Tapovan",
+      "kushavarta-kund": "Trimbakeshwar"
+    }
   },
   "pilgrimGuide": {
-    "eyebrow": "Phase 1 Structured Preview",
-    "heading": "Pilgrim Guide & Platform Roadmap",
-    "subheading": "Foundational etiquette for Godavari riverfronts alongside transparent previews of Phase 2 and Phase 3 operational tools.",
+    "eyebrow": "Phase 2 Pilgrim Planning",
+    "heading": "Pilgrim Guide, Entry Orientation & Checklist",
+    "subheading": "Practical orientation from major arrival points, a persistent preparation checklist, and transparent administrative advisory flags.",
+    "entrySelectorTitle": "Arrival Entry-Point Orientation",
+    "entrySelectorSubtitle": "Select an arrival hub to review general valley orientation before travel.",
+    "officialAdvisoryFlag": "2027 shuttle routes, parking zones, and road diversions: Pending Official Administration Advisories",
+    "entryPoints": [
+      {
+        "id": "nashik-road",
+        "title": "Nashik Road Railway Station",
+        "corridorTag": "Southeastern Rail Approach",
+        "orientation": "Major rail gateway southeast of Panchavati and the central Godavari ghats. Pilgrims proceed northwest along officially designated transit corridors toward the ghats.",
+        "advisoryNote": "2027 rail approach arrangements, holding areas, and feeder transport notices remain Pending Official Administration Advisories."
+      },
+      {
+        "id": "cbs",
+        "title": "Central Bus Stand (CBS / Mahamarg)",
+        "corridorTag": "Central Nashik Hub",
+        "orientation": "Central road junction connecting state highway approaches with both Panchavati ghats and the westward Trimbak Road corridor.",
+        "advisoryNote": "2027 bus terminal operations and traffic regulations during Parva days remain Pending Official Administration Advisories."
+      },
+      {
+        "id": "trimbak-road",
+        "title": "Trimbak Road Approach",
+        "corridorTag": "Westward Valley Corridor",
+        "orientation": "Primary corridor linking Nashik westward toward the Brahmagiri hills and Trimbakeshwar's Kushavarta Kund.",
+        "advisoryNote": "2027 traffic diversions, parking arrangements, and public transport advisories remain Pending Official Administration Advisories."
+      }
+    ],
+    "checklistTitle": "Persistent Pilgrim Preparation Checklist",
+    "checklistSubtitle": "Saved automatically in your browser (localStorage) for calm preparation ahead of your journey.",
+    "checklistProgress": "{done} of {total} prepared",
+    "checklistReset": "Reset Checklist",
+    "checklistItems": [
+      {
+        "id": "footwear",
+        "title": "Supportive Walking Footwear & Bag",
+        "detail": "Prepare for multi-kilometer pedestrian corridors and carry a small cloth bag for shoes near ghat steps."
+      },
+      {
+        "id": "id-copies",
+        "title": "Physical Photo ID & Printed Contact Card",
+        "detail": "Carry a laminated card with family phone numbers and home address in case mobile batteries or networks fail."
+      },
+      {
+        "id": "hydration",
+        "title": "Reusable Water Bottle & Light Layers",
+        "detail": "Keep drinking water and weather-appropriate clothing for early Brahma Muhurta chill and daytime sun."
+      },
+      {
+        "id": "meeting-point",
+        "title": "Agreed Family Meeting Landmark",
+        "detail": "Fix a clear landmark outside dense bathing steps so elders or groups can reunite calmly without phone reliance."
+      },
+      {
+        "id": "helplines",
+        "title": "Saved Emergency Numbers & Official Bulletins",
+        "detail": "Note 112 / 108 / 100 and check Nashik–Trimbakeshwar Simhastha Authority updates prior to departure."
+      },
+      {
+        "id": "eco-kit",
+        "title": "River-Respectful Bathing Essentials",
+        "detail": "Avoid single-use plastic pouches, soaps, or detergents along Ramkund and Kushavarta Kund."
+      }
+    ],
     "etiquetteTitle": "Riverfront Etiquette & Essential Preparation",
     "etiquetteItems": [
       {
@@ -137,46 +504,71 @@
         "detail": "Avoid soaps, plastics, and non-biodegradable offerings in Ramkund and Kushavarta Kund; keep stone steps clear for elders and incoming pilgrims."
       },
       {
-        "title": "Prepare for Long Pedestrian Walks",
-        "detail": "Major bathing days involve multi-kilometer pedestrian corridors between outer shuttle bays, Sadhugram, Panchavati, and the riverfront."
+        "title": "Prepare for Extended Walking",
+        "detail": "Major bathing days involve extended pedestrian movement between holding zones, Sadhugram, Panchavati, and the riverfront."
       },
       {
         "title": "Observe Distinct Town Access",
-        "detail": "Nashik ghats and Trimbakeshwar's Kushavarta Kund sit roughly 28 km apart and follow separate crowd-regulation schedules."
+        "detail": "Nashik ghats and Trimbakeshwar's Kushavarta Kund sit in distinct valley precincts and follow separate crowd-regulation schedules."
       }
     ],
-    "roadmapTitle": "Upcoming Phase 2 & Phase 3 Utilities",
-    "roadmapSubtitle": "Out of scope in Phase 1 — intentionally deferred until verified municipal feeds and spatial datasets are ready.",
+    "roadmapTitle": "Phase 3 Roadmap (Out of Phase 2 Scope)",
+    "roadmapSubtitle": "Intentionally reserved for Phase 3 once official feeds and offline engineering are finalized.",
     "roadmapItems": [
       {
-        "phase": "Phase 2",
-        "title": "Interactive Ghat & Corridor Route Map",
-        "detail": "Vector wayfinding across Ramkund, Tapovan, Panchavati, Sadhugram, and Trimbakeshwar holding areas with verified walking distances."
+        "phase": "Phase 2 Active",
+        "title": "Self-Drawing Sacred Route Diagram & Demo HUD",
+        "detail": "Editorial SVG route map connecting Nashik & Trimbakeshwar nodes plus the interactive DEMO DATA crowd simulator and emergency drawer."
       },
       {
-        "phase": "Phase 2",
-        "title": "Verified Snan & Akhara Procession Schedule",
-        "detail": "Live replacement of unverified placeholders once official Panchang and Mela Authority schedules are gazetted."
-      },
-      {
-        "phase": "Phase 2 / 3",
-        "title": "Crowd Advisory & Shuttle Interface",
-        "detail": "Structured zone advisory cards driven by authorized feeds—currently represented only by static DEMO DATA schema checks below."
+        "phase": "Phase 2 Active",
+        "title": "Shahi Snan & Akhada Timeline + Lite Mode",
+        "detail": "Scroll-synced timeline cards, verified Akhada cultural overviews, and single-tap persistent Lite Mode."
       },
       {
         "phase": "Phase 3",
-        "title": "Offline PWA Pilgrim Companion & Emergency HUD",
-        "detail": "Low-connectivity service worker caching, medical post locators, and verified helpline directories."
+        "title": "Full Offline PWA Service Worker",
+        "detail": "Offline-first caching of verified maps, helplines, and official schedules for congested network zones."
+      },
+      {
+        "phase": "Phase 3",
+        "title": "Ambient Godavari Soundscape & Live Official Feeds",
+        "detail": "Optional gentle acoustic bell/river audio layer and integration with authenticated official 2027 authority APIs."
       }
     ],
     "demoSectionTitle": "Phase 2 Schema Contract Preview (crowd.mock.json)",
     "demoBadge": "DEMO DATA",
     "demoLevels": {
-      "low": "Sample: Quiet",
+      "low": "Sample: Calm",
       "moderate": "Sample: Moderate",
       "elevated": "Sample: Elevated"
     },
-    "notLiveNote": "Static Phase 1 placeholder — not real-time tracking"
+    "notLiveNote": "Static DEMO DATA placeholder — not real-time tracking",
+    "contactCard": {
+      "eyebrow": "100% Browser-Local Offline Safety",
+      "title": "Offline Family Meeting-Point Card",
+      "subtitle": "Generate a wallet-sized printable PNG card with your family phone numbers, agreed verified Godavari meeting landmark, and India's emergency helplines — processed strictly in your browser with zero server transmission.",
+      "privacyBadge": "Local-Only · Zero Server Upload",
+      "privacyNote": "All details entered above stay inside this browser tab only and are drawn directly onto the PNG image.",
+      "groupLabel": "Family / Group Name",
+      "groupPlaceholder": "e.g. Deshmukh Family · Pune",
+      "primaryPhoneLabel": "Primary Mobile Number",
+      "primaryPhonePlaceholder": "e.g. +91 98XXX XXXXX",
+      "secondaryLabel": "Alternate / Elder Name & Phone",
+      "secondaryPlaceholder": "e.g. Smt. Asha · +91 94XXX XXXXX",
+      "landmarkLabel": "Agreed Sacred Meeting Landmark",
+      "noteLabel": "Meeting Time / Landmark Note",
+      "notePlaceholder": "e.g. Reunite near main stone mandap",
+      "downloadBtn": "Download Offline Contact Card (PNG)",
+      "downloadedToast": "PNG Contact Card Downloaded",
+      "canvasAria": "Preview of Offline Family Meeting-Point Contact Card",
+      "canvasHeader": "SIMHASTHA KUMBH 2027 · OFFLINE SAFETY CARD",
+      "canvasTitle": "Family Reunion & Emergency Pass",
+      "canvasFallbackDash": "— (Enter Details Before Travel) —",
+      "canvasDefaultNote": "Reunite calmly at this verified ghat landmark",
+      "canvasHelplinesHeader": "VERIFIED NATIONAL HELPLINES · INDIA",
+      "canvasFooterNote": "Independent informational tool · Generated locally in browser · Always follow Mela Authority directions"
+    }
   },
   "status": {
     "unverified_placeholder": "Unverified Placeholder",
@@ -185,11 +577,404 @@
   },
   "footer": {
     "identity": "SIMHASTHA KUMBH 2027",
-    "subtitle": "Nashik – Trimbakeshwar Cultural & Informational Foundation · Phase 1",
+    "subtitle": "Nashik – Trimbakeshwar Cultural & Informational Platform · Phase 2",
     "navigationTitle": "Navigation",
     "languageTitle": "Language",
     "disclaimerTitle": "Independent Informational Prototype",
-    "disclaimer": "This platform is an independent cultural and informational prototype built for Phase 1 exploration. It is not an official government portal. All 2027 Shahi Snan dates, traffic plans, medical points, and administrative advisories must be verified with the Nashik–Trimbakeshwar Simhastha Mela Authority and Maharashtra Government notices.",
-    "phaseTag": "Phase 1 · Restrained Editorial Foundation"
+    "disclaimer": "This platform is an independent cultural and informational prototype. It is not an official government portal. All 2027 Shahi Snan dates, shuttle plans, parking zones, medical camps, and administrative advisories must be verified with the Nashik–Trimbakeshwar Simhastha Mela Authority and Maharashtra Government notices.",
+    "phaseTag": "Phase 2 · Sacred Route, Timeline & Pilgrim HUD"
+  },
+  "transitExplorer": {
+    "panelAria": "3D Visual Transit and Route Explorer",
+    "returnToJourney": "Return to Journey",
+    "explore3dRouteCta": "Explore 3D Route",
+    "explore2dRouteCta": "Explore 2D Route Schematic",
+    "flyAlongCta": "Fly Along Valley Corridor",
+    "flyingStop": "Pause Fly-Through",
+    "routeTitles": {
+      "railway": "Nashik Road (NK) Rail Corridors",
+      "bus": "Regional Highway Corridors",
+      "trimbakeshwar": "Ramkund -> Trimbakeshwar Valley Corridor"
+    },
+    "tabs": {
+      "railway": "Railway Station",
+      "bus": "Bus Stand",
+      "trimbakeshwar": "Trimbakeshwar Route"
+    },
+    "routes": {
+      "railway": {
+        "pills": {
+          "distance": "NK to Ramkund Corridor"
+        }
+      },
+      "bus": {
+        "pills": {
+          "distance": "Regional Highway Network"
+        }
+      },
+      "trimbakeshwar": {
+        "pills": {
+          "distance": "Westward Valley Corridor"
+        }
+      }
+    },
+    "waypoints": {
+      "ramkund-0km": "Ramkund · Nashik",
+      "anjaneri-14km": "Anjaneri Foothills · Valley",
+      "kushavarta-28km": "Kushavarta Kund · Trimbakeshwar"
+    },
+    "pillLabels": {
+      "origin": "Corridor",
+      "distance": "Link",
+      "status": "2027 Status"
+    },
+    "corridors": {
+      "western-mumbai": {
+        "label": "Mumbai -> NK",
+        "origin": "Mumbai Rail Approach via Kasara Ghat",
+        "distance": "Southwestern Rail Axis",
+        "status": "Pending Official 2027 Advisories"
+      },
+      "western-gujarat": {
+        "label": "Gujarat -> NK",
+        "origin": "Surat & Ahmedabad Western Trunk",
+        "distance": "Northwestern Rail Axis",
+        "status": "Pending Official 2027 Advisories"
+      },
+      "northern-delhi": {
+        "label": "North / Delhi",
+        "origin": "Delhi – Bhopal – Bhusawal Trunk",
+        "distance": "Northern Rail Axis",
+        "status": "Pending Official 2027 Advisories"
+      },
+      "eastern-patna": {
+        "label": "East / Varanasi",
+        "origin": "Patna – Prayagraj – Itarsi Line",
+        "distance": "Eastern Rail Axis",
+        "status": "Pending Official 2027 Advisories"
+      },
+      "southern-hyderabad": {
+        "label": "South / Pune",
+        "origin": "Southern Corridor via Manmad Junction",
+        "distance": "Southern Rail Axis",
+        "status": "Pending Official 2027 Advisories"
+      },
+      "nk-ramkund": {
+        "label": "NK -> Ramkund Link",
+        "origin": "Nashik Road Station to Panchavati",
+        "distance": "Final Riverfront Approach",
+        "status": "Pending Official 2027 Advisories"
+      },
+      "nh160-sw": {
+        "label": "NH-160 (Mumbai)",
+        "origin": "Mumbai / Thane SW Highway",
+        "distance": "Southwestern Highway Axis",
+        "status": "Pending Official 2027 Advisories"
+      },
+      "nh60-south": {
+        "label": "NH-60 (Pune)",
+        "origin": "Pune – Sinnar Highway Approach",
+        "distance": "Southern Highway Axis",
+        "status": "Pending Official 2027 Advisories"
+      },
+      "east-shirdi": {
+        "label": "East (Shirdi)",
+        "origin": "Shirdi – Sambhajinagar Approach",
+        "distance": "Eastern Highway Axis",
+        "status": "Pending Official 2027 Advisories"
+      },
+      "nh60-north": {
+        "label": "NH-60 (Dhule)",
+        "origin": "Dhule – Malegaon Northern Axis",
+        "distance": "Northern Highway Axis",
+        "status": "Pending Official 2027 Advisories"
+      },
+      "nw-saputara": {
+        "label": "NW (Saputara)",
+        "origin": "Saputara – South Gujarat Ghats",
+        "distance": "Northwestern Ghat Axis",
+        "status": "Pending Official 2027 Advisories"
+      },
+      "trimbak-corridor": {
+        "label": "Trimbak Road Corridor",
+        "origin": "Ramkund -> Trimbak Naka -> Mahiravni -> Anjaneri -> Trimbakeshwar",
+        "distance": "~28–30 km One-Way · ~58–60 km Round-Trip",
+        "status": "Official 2027 Traffic Plan Pending"
+      }
+    }
+  },
+  "crowdTwin": {
+    "panelAria": "Simulated Crowd Flow Digital Twin Controls",
+    "simulatedBanner": "SIMULATED DEMO DATA — NOT LIVE TRACKING",
+    "launch3dTwin": "View 3D Flow Twin",
+    "launch2dTwin": "View 2D Flow Schematic",
+    "exitTwin": "Exit 3D Twin",
+    "aerialView": "Aerial View",
+    "riverView": "River View",
+    "divertToTapovan": "Divert to Tapovan"
+  },
+  "guidedDarshan": {
+    "startBtn": "3D Road Tour",
+    "dockShort": "Road Tour",
+    "stopBtn": "Exit Tour",
+    "stopAria": "Stop Guided Darshan 3D road flight",
+    "pauseBtn": "Pause",
+    "resumeBtn": "Resume",
+    "badge": "Guided Darshan · Trimbak Road",
+    "autoTag": "0 → ~30 km",
+    "overlayAria": "Guided Darshan Trimbak Road 3D tour controls",
+    "stopsAria": "Jump to stop along Trimbak Road corridor",
+    "oneWayBadge": "One-Way: ~28–30 km (Trimbak Rd)",
+    "roundTripBadge": "Round-Trip: ~58–60 km",
+    "trafficPendingBadge": "Official 2027 Traffic Plan Pending",
+    "googleMapsCta": "Open Live Turn-by-Turn in Google Maps",
+    "milestones": {
+      "ramkund-0km": {
+        "short": "Ramkund (0 km)",
+        "title": "Start — Ramkund & Panchavati (0 km)",
+        "direction": "Begin on Panchavati Godavari riverfront and head toward Trimbak Naka junction"
+      },
+      "trimbak-naka-3km": {
+        "short": "Trimbak Naka (~3 km)",
+        "title": "Stop 2 — Trimbak Naka / CBS Junction (~3 km)",
+        "direction": "Exit central Nashik westward onto the main Trimbak Road highway corridor"
+      },
+      "mahiravni-10km": {
+        "short": "Mahiravni (~10 km)",
+        "title": "Stop 3 — Satpur / Mahiravni Stretch (~10 km)",
+        "direction": "Continue west along the open tree-lined Sahyadri valley highway toward Anjaneri"
+      },
+      "anjaneri-20km": {
+        "short": "Anjaneri (~20 km)",
+        "title": "Stop 4 — Anjaneri Foothills (~20 km)",
+        "direction": "Pass beneath the dramatic Anjaneri cliff peak as Brahmagiri rises ahead"
+      },
+      "trimbakeshwar-28km": {
+        "short": "Trimbakeshwar (~29 km)",
+        "title": "Destination — Trimbakeshwar & Kushavarta Kund (~28–30 km)",
+        "direction": "Arrive at Hemadpanthi Trimbakeshwar Jyotirlinga & Kushavarta Kund below Brahmagiri"
+      }
+    }
+  },
+  "webglRecovery": {
+    "badge": "Graphics Fallback",
+    "message": "Your device graphics context paused safely. Restore dynamically or switch smoothly to Lite mode.",
+    "switchLiteBtn": "Switch to Lite Mode"
+  },
+  "spatialSheet": {
+    "dialogAria": "Spatial Command Sheet",
+    "explorePill": "Explore",
+    "tabs": {
+      "routes": "Routes",
+      "light": "Light",
+      "crowd": "Crowd",
+      "saarthi": "Saarthi",
+      "help": "Help",
+      "quality": "Quality"
+    },
+    "routes": {
+      "tiles": {
+        "railway": "Rail (NK)",
+        "bus": "Highway",
+        "trimbakeshwar": "Trimbak"
+      },
+      "chipLabels": {
+        "corridor": "Corridor",
+        "distance": "Distance",
+        "status": "Status"
+      },
+      "corridors": {
+        "railway": "Nashik Rd → Ramkund",
+        "bus": "NH-160 · NH-60",
+        "trimbakeshwar": "Trimbak Road"
+      },
+      "distances": {
+        "railway": "All-India Rail",
+        "bus": "Highway Network",
+        "trimbakeshwar": "~28–30 km (1-Way) · ~58–60 km (RT)"
+      },
+      "statusChip": "2027 Shuttles Pending",
+      "viewFull3d": "View Full 3D",
+      "aerialValley": "Nashik 3D City",
+      "flyRoad": "Fly Road",
+      "googleMaps": "Google Maps"
+    },
+    "light": {
+      "scrubberAria": "Lighting phase scrubber",
+      "presets": {
+        "scroll": "Scroll",
+        "dawn": "Dawn",
+        "noon": "Noon",
+        "sunset": "Sunset",
+        "mahaAarti": "Aarti"
+      }
+    },
+    "crowd": {
+      "ribbons": "3D Ribbons",
+      "on": "ON",
+      "off": "OFF",
+      "aerial": "Aerial",
+      "river": "River",
+      "demoBadge": "SIMULATED DEMO DATA",
+      "sites": {
+        "ramkund": "Ramkund",
+        "panchavati": "Panchavati",
+        "tapovan": "Tapovan",
+        "kushavarta": "Kushavarta"
+      }
+    },
+    "saarthi": {
+      "micAria": "Voice command microphone",
+      "placeholder": "Ask or control 3D...",
+      "sendAria": "Send Saarthi query",
+      "thinking": "Consulting...",
+      "quick": {
+        "trimbakTour": "Trimbak Tour",
+        "mahaAarti": "Maha Aarti",
+        "offerDiya": "Offer Diya"
+      }
+    },
+    "help": {
+      "labels": {
+        "emergency": "Emergency",
+        "ambulance": "Ambulance",
+        "police": "Police",
+        "fire": "Fire"
+      },
+      "offlineCard": "Offline Family Card ↓",
+      "cardSaved": "Card Downloaded ✓"
+    },
+    "quality": {
+      "dpr": "DPR",
+      "bloom": "Bloom",
+      "engine": "Engine",
+      "webglEngine": "WebGL PBR",
+      "liteEngine": "Lite CSS",
+      "autoTuned": "Auto-tuned for 60fps"
+    }
+  },
+  "explorer3d": {
+    "filtersAria": "Filter 3D valley locations",
+    "canvasOrbitAria": "Drag to orbit 3D Nashik valley",
+    "viewAerialBtn": "Nashik 3D City & Roads",
+    "viewRiverBtn": "River & Ghat View",
+    "resetView": "Reset",
+    "flyHereBtn": "Fly Here",
+    "exitPoiBtn": "Exit Focus",
+    "googleMapsBtn": "Google Maps",
+    "filters": {
+      "all": "All",
+      "ancient": "Ancient Sites",
+      "roads": "Highways",
+      "origin": "Godavari Origin",
+      "city": "City Hubs"
+    },
+    "categories": {
+      "origin": "River Origin",
+      "jyotirlinga": "Jyotirlinga",
+      "ancient": "Heritage Temple",
+      "ghat": "River Ghat",
+      "highway": "Connectivity"
+    },
+    "chipLabels": {
+      "zone": "Zone",
+      "distance": "From Ramkund",
+      "access": "Access"
+    },
+    "pois": {
+      "gangadwar": {
+        "title": "Gangadwar (Brahmagiri)",
+        "subtitle": "Cliffside source of the Godavari",
+        "zone": "Brahmagiri Hill",
+        "distance": "~31 km W",
+        "access": "Stone Steps"
+      },
+      "kushavarta-kund": {
+        "title": "Trimbakeshwar & Kushavarta",
+        "subtitle": "Sacred Jyotirlinga & origin kund",
+        "zone": "Trimbak Town",
+        "distance": "~28 km W",
+        "access": "SH-27 Link"
+      },
+      "anjaneri": {
+        "title": "Anjaneri Mountain",
+        "subtitle": "Tabletop Sahyadri ridge peak",
+        "zone": "Anjaneri Valley",
+        "distance": "~20 km W",
+        "access": "Trimbak Hwy"
+      },
+      "pandavleni": {
+        "title": "Pandavleni Caves",
+        "subtitle": "Ancient Trirashmi rock-cut caves",
+        "zone": "NH-160 South",
+        "distance": "~9 km SW",
+        "access": "Pathardi Phata"
+      },
+      "ramkund": {
+        "title": "Ramkund Ghat",
+        "subtitle": "Historic Amrit Snan bathing precinct",
+        "zone": "Central Riverfront",
+        "distance": "0 km Center",
+        "access": "Pedestrian Core"
+      },
+      "kalaram": {
+        "title": "Shree Kalaram Mandir",
+        "subtitle": "Black-basalt walled Panchavati temple",
+        "zone": "Panchavati",
+        "distance": "~0.8 km N",
+        "access": "Panchavati Walk"
+      },
+      "sundarnarayan": {
+        "title": "Sundarnarayan Temple",
+        "subtitle": "Maratha triple-spire riverfront shrine",
+        "zone": "Victoria Bridge",
+        "distance": "~0.5 km E",
+        "access": "Ghat Promenade"
+      },
+      "panchavati": {
+        "title": "Sita Gufa & Vatavriksha",
+        "subtitle": "Ancient banyan sanctuary precinct",
+        "zone": "Panchavati",
+        "distance": "~0.7 km NW",
+        "access": "Inner Precinct"
+      },
+      "tapovan": {
+        "title": "Tapovan Sanctuary",
+        "subtitle": "Godavari–Kapila eastern confluence",
+        "zone": "East Riverfront",
+        "distance": "~2.6 km E",
+        "access": "Tapovan Rd"
+      },
+      "trimbak-road": {
+        "title": "Trimbak Road Corridor",
+        "subtitle": "Four-lane valley pilgrim spine",
+        "zone": "Satpur – Anjaneri",
+        "distance": "28 km Corridor",
+        "access": "SH-27 Highway"
+      },
+      "dwarka-nh160": {
+        "title": "Dwarka Circle · NH-160",
+        "subtitle": "Mumbai–Agra & Pune junction flyover",
+        "zone": "Dwarka Viaduct",
+        "distance": "~2.8 km SE",
+        "access": "NH-160 · NH-60"
+      },
+      "nashik-road-nk": {
+        "title": "Nashik Road Station (NK)",
+        "subtitle": "Primary Central Railway arrival hub",
+        "zone": "Jail Rd – NH-60",
+        "distance": "~9.5 km SE",
+        "access": "Main Rail Trunk"
+      },
+      "ozar-airport": {
+        "title": "Nashik Airport (ISK)",
+        "subtitle": "Ozar regional air corridor",
+        "zone": "NH-60 North",
+        "distance": "~22 km NE",
+        "access": "Ozar Hwy Link"
+      }
+    },
+    "voyageEyebrow": "Scroll-Animated 3D Valley",
+    "voyageHeading": "Nashik to Brahmagiri Heritage"
   }
 }

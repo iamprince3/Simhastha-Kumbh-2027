@@ -1,0 +1,142 @@
+{
+  "schemaVersion": "1.0.0",
+  "datasetNote": {
+    "en": "Historically grounded overview of major Akhada traditions associated with the Nashik–Trimbakeshwar Simhastha Kumbh cycle. Specific 2027 procession timings and order lists remain unannounced.",
+    "hi": "नासिक-त्र्यंबकेश्वर सिंहस्थ कुंभ परंपरा से जुड़े प्रमुख अखाड़ों का ऐतिहासिक परिचय। 2027 की विशिष्ट शोभायात्रा समय-सारिणी की आधिकारिक घोषणा अभी प्रतीक्षित है।",
+    "mr": "नाशिक-त्र्यंबकेश्वर सिंहस्थ कुंभ परंपरेशी संबंधित प्रमुख आखाड्यांचा ऐतिहासिक परिचय. २०२७ मधील मिरवणुकीच्या निश्चित वेळापत्रकाची अधिकृत घोषणा अद्याप प्रतीक्षित आहे."
+  },
+  "akhadas": [
+    {
+      "id": "trimbakeshwar-shaiva-dashanami",
+      "order": 1,
+      "primaryCenter": "trimbakeshwar",
+      "sampradaya": {
+        "en": "Dashanami Shaiva Tradition",
+        "hi": "दशनामी शैव परंपरा",
+        "mr": "दशनामी शैव परंपरा"
+      },
+      "name": {
+        "en": "Trimbakeshwar Shaiva Akharas",
+        "hi": "त्र्यंबकेश्वर शैव अखाड़े",
+        "mr": "त्र्यंबकेश्वर शैव आखाडे"
+      },
+      "summary": {
+        "en": "Monastic orders tracing heritage to Adi Shankaracharya's Dashanami lineage—including Juna, Niranjani, Anand, Mahanirvani, Atal, Avahan, and Agni Akharas—traditionally assemble at Trimbakeshwar.",
+        "hi": "आदि शंकराचार्य की दशनामी परंपरा से जुड़े जूना, निरंजनी, आनंद, महानिर्वाणी, अटल, आवाहन और अग्नि सहित प्रमुख शैव अखाड़े परंपरागत रूप से त्र्यंबकेश्वर में एकत्रित होते हैं।",
+        "mr": "आदि शंकराचार्यांच्या दशनामी परंपरेशी जोडलेले जुना, निरंजनी, आनंद, महानिर्वाणी, अटल, आवाहन आणि अग्नी आखाडे परंपरेने त्र्यंबकेश्वर येथे एकत्र येतात."
+      },
+      "simhasthaRole": {
+        "en": "Ceremonial Amrit Snan takes place at Kushavarta Kund beneath Brahmagiri following traditional precedence.",
+        "hi": "ब्रह्मगिरि की तलहटी में कुशावर्त कुंड पर पारंपरिक क्रम के अनुसार अमृत स्नान संपन्न होता है।",
+        "mr": "ब्रह्मगिरीच्या पायथ्याशी असलेल्या कुशावर्त कुंडात पारंपरिक क्रमानुसार अमृत स्नान संपन्न होते."
+      },
+      "timingNote": {
+        "en": "2027 procession timings pending official announcement",
+        "hi": "2027 शोभायात्रा समय आधिकारिक घोषणा प्रतीक्षित",
+        "mr": "२०२७ मिरवणूक वेळा अधिकृत घोषणेच्या प्रतीक्षेत"
+      },
+      "source": "Traditional Simhastha Akhara Heritage Reference (2027 procession timings unannounced)",
+      "verifiedAt": null,
+      "status": "tentative"
+    },
+    {
+      "id": "nashik-vaishnava-ani",
+      "order": 2,
+      "primaryCenter": "nashik",
+      "sampradaya": {
+        "en": "Vaishnava Bairagi (Three Anis)",
+        "hi": "वैष्णव बैरागी (त्रि-अनी परंपरा)",
+        "mr": "वैष्णव बैरागी (तीन अनी परंपरा)"
+      },
+      "name": {
+        "en": "Nashik Vaishnava Ani Akharas",
+        "hi": "नासिक वैष्णव अनी अखाड़े",
+        "mr": "नाशिक वैष्णव अनी आखाडे"
+      },
+      "summary": {
+        "en": "The three Vaishnava Anis—Digambar, Nirmohi, and Nirvani—represent Ramanandi and allied Vaishnava monastic lineages centered around Panchavati and Sadhugram in Nashik.",
+        "hi": "दिगंबर, निर्मोही और निर्वाणी—ये तीन वैष्णव अनी अखाड़े नासिक में पंचवटी और साधुग्राम के केंद्र में रामानंदी एवं वैष्णव संत परंपरा का प्रतिनिधित्व करते हैं।",
+        "mr": "दिगंबर, निर्मोही आणि निर्वाणी ही तीन वैष्णव अनी आखाड्यांची परंपरा नाशिकमध्ये पंचवटी आणि साधुग्राम परिसरात केंद्रित असते."
+      },
+      "simhasthaRole": {
+        "en": "Processions move from the Tapovan–Sadhugram camps toward Ramkund on the Godavari riverfront.",
+        "hi": "शोभायात्राएँ तपोवन-साधुग्राम शिविर क्षेत्र से गोदावरी तट स्थित रामकुंड की ओर प्रस्थान करती हैं।",
+        "mr": "या आखाड्यांच्या मिरवणुका तपोवन-साधुग्राम शिबिर परिसरातून गोदावरी तीरावरील रामकुंडाकडे निघतात."
+      },
+      "timingNote": {
+        "en": "2027 procession timings pending official announcement",
+        "hi": "2027 शोभायात्रा समय आधिकारिक घोषणा प्रतीक्षित",
+        "mr": "२०२७ मिरवणूक वेळा अधिकृत घोषणेच्या प्रतीक्षेत"
+      },
+      "source": "Traditional Simhastha Akhara Heritage Reference (2027 procession timings unannounced)",
+      "verifiedAt": null,
+      "status": "tentative"
+    },
+    {
+      "id": "udasin-nirmal-traditions",
+      "order": 3,
+      "primaryCenter": "both",
+      "sampradaya": {
+        "en": "Udasin & Nirmal Sampradayas",
+        "hi": "उदासीन एवं निर्मल संप्रदाय",
+        "mr": "उदासीन व निर्मल संप्रदाय"
+      },
+      "name": {
+        "en": "Udasin & Nirmal Akharas",
+        "hi": "उदासीन तथा निर्मल अखाड़े",
+        "mr": "उदासीन आणि निर्मल आखाडे"
+      },
+      "summary": {
+        "en": "Shri Panchayati Bada Udasin, Naya Udasin, and Shri Panchayati Nirmal Akharas maintain centuries-old ascetic, charitable, and scriptural traditions across Kumbh congregations.",
+        "hi": "श्री पंचायती बड़ा उदासीन, नया उदासीन और श्री पंचायती निर्मल अखाड़े कुंभ पर्वों में सदियों पुरानी तप, सेवा और शास्त्र-परंपरा का निर्वहन करते हैं।",
+        "mr": "श्री पंचायती बडा उदासीन, नया उदासीन आणि श्री पंचायती निर्मल आखाडे कुंभ पर्वांमध्ये शतकानुशतके चालत आलेली साधना व सेवा परंपरा जपतात."
+      },
+      "simhasthaRole": {
+        "en": "Participate with designated camp precincts and ceremonial bath turns coordinated through Akhara leadership.",
+        "hi": "अखाड़ा नेतृत्व द्वारा समन्वित निर्धारित शिविर क्षेत्रों और पारंपरिक स्नान क्रम में सहभागिता।",
+        "mr": "आखाडा नेतृत्वाच्या समन्वयाने ठरलेल्या शिबिर क्षेत्रांत आणि पारंपरिक स्नान क्रमाने सहभाग घेतात."
+      },
+      "timingNote": {
+        "en": "2027 procession timings pending official announcement",
+        "hi": "2027 शोभायात्रा समय आधिकारिक घोषणा प्रतीक्षित",
+        "mr": "२०२७ मिरवणूक वेळा अधिकृत घोषणेच्या प्रतीक्षेत"
+      },
+      "source": "Traditional Simhastha Akhara Heritage Reference (2027 procession timings unannounced)",
+      "verifiedAt": null,
+      "status": "tentative"
+    },
+    {
+      "id": "akhara-parishad-protocol",
+      "order": 4,
+      "primaryCenter": "both",
+      "sampradaya": {
+        "en": "Inter-Akhara Coordination",
+        "hi": "अंतर-अखाड़ा समन्वय",
+        "mr": "आंतर-आखाडा समन्वय"
+      },
+      "name": {
+        "en": "Akhara Parishad & Snan Order",
+        "hi": "अखाड़ा परिषद एवं स्नान क्रम",
+        "mr": "आखाडा परिषद व स्नान क्रम"
+      },
+      "summary": {
+        "en": "Formal Shahi (Amrit) Snan sequencing between Shaiva, Vaishnava, Udasin, and Nirmal orders is settled ahead of each Kumbh in consultation with the Akhara Parishad and local authorities.",
+        "hi": "शैव, वैष्णव, उदासीन और निर्मल अखाड़ों के मध्य शाही (अमृत) स्नान का औपचारिक क्रम अखाड़ा परिषद व स्थानीय प्रशासन के परामर्श से तय होता है।",
+        "mr": "शैव, वैष्णव, उदासीन आणि निर्मल आखाड्यांमधील शाही (अमृत) स्नानाचा अधिकृत क्रम आखाडा परिषद आणि स्थानिक प्रशासनाच्या सल्लामसलतीने निश्चित केला जातो."
+      },
+      "simhasthaRole": {
+        "en": "General pilgrims bathe after scheduled Akhara rituals or along adjacent regulated riverfront ghats.",
+        "hi": "सामान्य श्रद्धालु निर्धारित अखाड़ा स्नान के पश्चात या समीपवर्ती नियंत्रित घाटों पर स्नान करते हैं।",
+        "mr": "सर्वसामान्य भाविक नियोजित आखाडा स्नानानंतर किंवा लगतच्या नियंत्रित घाटांवर स्नान करतात."
+      },
+      "timingNote": {
+        "en": "2027 official protocol awaiting Mela Authority notification",
+        "hi": "2027 आधिकारिक प्रोटोकॉल मेला प्राधिकरण अधिसूचना प्रतीक्षित",
+        "mr": "२०२७ अधिकृत कार्यपद्धती मेळा प्राधिकरण अधिसूचनेच्या प्रतीक्षेत"
+      },
+      "source": "Awaiting Official 2027 Akhara Parishad & Nashik–Trimbakeshwar Administration Gazette",
+      "verifiedAt": null,
+      "status": "unverified_placeholder"
+    }
+  ]
+}

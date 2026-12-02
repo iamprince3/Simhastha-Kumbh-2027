@@ -1,130 +1,374 @@
 {
-  "schemaVersion": "1.0.0",
+  "schemaVersion": "2.0.0",
   "calendarNotice": {
-    "en": "Official 2027 Shahi (Amrit) Snan dates for Nashik and Trimbakeshwar must be confirmed against announcements from the Akhada Parishad, Panchang scholars, and the Nashik–Trimbakeshwar Simhastha Mela Authority. No date below is presented as officially finalized.",
-    "hi": "नासिक और त्र्यंबकेश्वर के लिए 2027 की आधिकारिक शाही (अमृत) स्नान तिथियों की पुष्टि अखाड़ा परिषद, पंचांग विद्वानों तथा नासिक-त्र्यंबकेश्वर सिंहस्थ मेला प्राधिकरण की घोषणा के अनुसार ही की जानी चाहिए। नीचे दी गई कोई भी प्रविष्टि अंतिम आधिकारिक तिथि नहीं है।",
-    "mr": "नाशिक आणि त्र्यंबकेश्वरमधील २०२७ च्या अधिकृत शाही (अमृत) स्नानाच्या तारखा आखाडा परिषद, पंचांग अभ्यासक आणि नाशिक-त्र्यंबकेश्वर सिंहस्थ मेळा प्राधिकरणाच्या घोषणेनुसारच निश्चित मानाव्या. खालील कोणतीही नोंद अंतिम अधिकृत तारीख म्हणून दिलेली नाही."
+    "en": "Official Nashik–Trimbakeshwar Simhastha Kumbh 2026–2028 bathing & milestone dates (31 Oct 2026 Dhwajarohan through 24 Jul 2028 Dhwaj Avtaran). Exact auspicious muhurat clock windows, Akhada procession order, and traffic advisories remain subject to official Mela Authority & Akhada Parishad bulletins.",
+    "hi": "नासिक–त्र्यंबकेश्वर सिंहस्थ कुंभ 2026–2028 की आधिकारिक स्नान एवं मुख्य पर्व तिथियाँ (31 अक्टूबर 2026 ध्वजारोहण से 24 जुलाई 2028 ध्वज अवतरण तक)। सटीक मुहूर्त समय, अखाड़ा शोभायात्रा क्रम और यातायात व्यवस्थाएँ मेला प्राधिकरण व अखाड़ा परिषद के आधिकारिक निर्देशों के अधीन रहेंगी।",
+    "mr": "नाशिक–त्र्यंबकेश्वर सिंहस्थ कुंभ २०२६–२०२८ च्या अधिकृत स्नान व प्रमुख पर्वांच्या तारखा (३१ ऑक्टोबर २०२६ ध्वजारोहण ते २४ जुलै २०२८ ध्वज अवतरण). नेमक्या मुहूर्ताच्या वेळा, आखाडा मिरवणूक क्रम आणि वाहतूक नियोजन मेळा प्राधिकरण व आखाडा परिषदेच्या अधिकृत अधिसूचनेनुसार राहतील."
   },
   "occasions": [
     {
-      "id": "dhwajarohan-inaugural",
+      "id": "dhwajarohan-2026",
       "sequenceOrder": 1,
+      "category": "milestone",
       "locationScope": "both",
       "title": {
-        "en": "Dhwajarohan & Simhastha Inauguration",
-        "hi": "ध्वजारोहण एवं सिंहस्थ शुभारंभ",
-        "mr": "ध्वजारोहण व सिंहस्थ प्रारंभ"
+        "en": "Dhwajarohan (Formal Opening)",
+        "hi": "ध्वजारोहण (औपचारिक शुभारंभ)",
+        "mr": "ध्वजारोहण (औपचारिक प्रारंभ)"
       },
       "traditionalContext": {
-        "en": "Ceremonial flag hoisting at Ramkund (Nashik) and Trimbakeshwar marking the astronomical entry of Brihaspati (Jupiter) into Simha Rashi and the formal opening of the Simhastha cycle.",
-        "hi": "गुरु (बृहस्पति) के सिंह राशि में प्रवेश के साथ रामकुंड (नासिक) एवं त्र्यंबकेश्वर में ध्वजारोहण के माध्यम से सिंहस्थ पर्व का पारंपरिक शुभारंभ।",
-        "mr": "गुरू ग्रहाच्या सिंह राशीतील प्रवेशानिमित्त रामकुंड (नाशिक) आणि त्र्यंबकेश्वर येथे ध्वजारोहणाने सिंहस्थ पर्वाचा पारंपरिक प्रारंभ."
+        "en": "Ceremonial flag hoisting at Ramkund (Nashik) and Kushavarta (Trimbakeshwar) marking the formal opening of the Simhastha Kumbh cycle.",
+        "hi": "रामकुंड (नासिक) और कुशावर्त (त्र्यंबकेश्वर) में सिंहस्थ कुंभ महापर्व के औपचारिक शुभारंभ का पावन ध्वजारोहण।",
+        "mr": "रामकुंड (नाशिक) आणि कुशावर्त (त्र्यंबकेश्वर) येथे सिंहस्थ कुंभ पर्वाच्या औपचारिक प्रारंभाचे पवित्र ध्वजारोहण."
       },
-      "dateIso": null,
+      "dateIso": "2026-10-31",
+      "endDateIso": null,
       "dateDisplay": {
-        "en": "Pending Official Muhurat Notification",
-        "hi": "आधिकारिक मुहूर्त घोषणा प्रतीक्षित",
-        "mr": "अधिकृत मुहूर्त अधिसूचना प्रतीक्षित"
+        "en": "31 Oct 2026",
+        "hi": "31 अक्टूबर 2026",
+        "mr": "३१ ऑक्टोबर २०२६"
       },
-      "source": "Awaiting Official Nashik–Trimbakeshwar Simhastha 2027 Gazette & Akhada Parishad Schedule",
-      "verifiedAt": null,
-      "status": "unverified_placeholder"
+      "source": "Nashik–Trimbakeshwar Simhastha Kumbh Official Calendar (2026–2028)",
+      "verifiedAt": "2026-10-31",
+      "status": "official"
     },
     {
-      "id": "pratham-amrit-snan",
+      "id": "kark-sankranti-guru-purnima-2027",
       "sequenceOrder": 2,
+      "category": "parva_snan",
       "locationScope": "both",
       "title": {
-        "en": "Pratham Shahi / Amrit Snan",
-        "hi": "प्रथम शाही / अमृत स्नान",
-        "mr": "प्रथम शाही / अमृत स्नान"
+        "en": "Kark Sankranti & Guru Purnima",
+        "hi": "कर्क संक्रांति एवं गुरु पूर्णिमा",
+        "mr": "कर्क संक्रांती व गुरुपौर्णिमा"
       },
       "traditionalContext": {
-        "en": "First major royal procession and ceremonial bath by the Akharas at Kushavarta Kund (Trimbakeshwar) and Ramkund (Nashik) following traditional order of precedence.",
-        "hi": "पारंपरिक क्रमानुसार कुशावर्त कुंड (त्र्यंबकेश्वर) एवं रामकुंड (नासिक) में अखाड़ों का प्रथम प्रमुख शाही स्नान एवं शोभायात्रा।",
-        "mr": "पारंपरिक क्रमानुसार कुशावर्त कुंड (त्र्यंबकेश्वर) व रामकुंड (नाशिक) येथे आखाड्यांचे पहिले प्रमुख शाही स्नान आणि मिरवणूक."
+        "en": "Auspicious Parva Snan window honoring spiritual teachers and the solar transition during the sacred bathing season.",
+        "hi": "पावन स्नान काल में कर्क संक्रांति और गुरु पूर्णिमा का विशेष पर्व स्नान अवसर।",
+        "mr": "पवित्र स्नान काळातील कर्क संक्रांती आणि गुरुपौर्णिमेचे मंगल पर्वणी स्नान."
       },
-      "dateIso": null,
+      "dateIso": "2027-07-17",
+      "endDateIso": "2027-07-18",
       "dateDisplay": {
-        "en": "2027 Date Pending Official Announcement",
-        "hi": "2027 तिथि आधिकारिक घोषणा प्रतीक्षित",
-        "mr": "२०२७ तारीख अधिकृत घोषणा प्रतीक्षित"
+        "en": "17–18 Jul 2027",
+        "hi": "17–18 जुलाई 2027",
+        "mr": "१७–१८ जुलै २०२७"
       },
-      "source": "Awaiting Official Nashik–Trimbakeshwar Simhastha 2027 Gazette & Akhada Parishad Schedule",
-      "verifiedAt": null,
-      "status": "unverified_placeholder"
+      "source": "Nashik–Trimbakeshwar Simhastha Kumbh Official Calendar (2026–2028)",
+      "verifiedAt": "2026-10-31",
+      "status": "official"
     },
     {
-      "id": "dwitiya-amrit-snan",
+      "id": "nagar-pradakshina-2027",
       "sequenceOrder": 3,
-      "locationScope": "both",
+      "category": "milestone",
+      "locationScope": "nashik",
       "title": {
-        "en": "Dwitiya Shahi / Amrit Snan",
-        "hi": "द्वितीय शाही / अमृत स्नान",
-        "mr": "द्वितीय शाही / अमृत स्नान"
+        "en": "Nagar Pradakshina",
+        "hi": "नगर प्रदक्षिणा",
+        "mr": "नगर प्रदक्षिणा"
       },
       "traditionalContext": {
-        "en": "Second major Shahi Snan observance drawing widespread pilgrim participation along the Godavari ghats and Trimbakeshwar corridor.",
-        "hi": "गोदावरी घाटों और त्र्यंबकेश्वर परिक्षेत्र में व्यापक श्रद्धालु सहभागिता वाला द्वितीय प्रमुख शाही स्नान पर्व।",
-        "mr": "गोदावरीचे घाट आणि त्र्यंबकेश्वर परिसरात भाविकांच्या मोठ्या सहभागासह संपन्न होणारे दुसरे प्रमुख शाही स्नान पर्व."
+        "en": "Traditional sacred circumambulation of historic Nashik preceding the main Amrit Snan dates.",
+        "hi": "प्रमुख अमृत स्नान तिथियों से पूर्व नासिक नगर की पारंपरिक पावन प्रदक्षिणा।",
+        "mr": "प्रमुख अमृत स्नान पर्वांपूर्वी नाशिक नगरीची पारंपरिक पवित्र प्रदक्षिणा."
       },
-      "dateIso": null,
+      "dateIso": "2027-07-29",
+      "endDateIso": null,
       "dateDisplay": {
-        "en": "2027 Date Pending Official Announcement",
-        "hi": "2027 तिथि आधिकारिक घोषणा प्रतीक्षित",
-        "mr": "२०२७ तारीख अधिकृत घोषणा प्रतीक्षित"
+        "en": "29 Jul 2027",
+        "hi": "29 जुलाई 2027",
+        "mr": "२९ जुलै २०२७"
       },
-      "source": "Awaiting Official Nashik–Trimbakeshwar Simhastha 2027 Gazette & Akhada Parishad Schedule",
-      "verifiedAt": null,
-      "status": "unverified_placeholder"
+      "source": "Nashik–Trimbakeshwar Simhastha Kumbh Official Calendar (2026–2028)",
+      "verifiedAt": "2026-10-31",
+      "status": "official"
     },
     {
-      "id": "tritiya-amrit-snan",
+      "id": "first-amrit-snan-2027",
       "sequenceOrder": 4,
+      "category": "amrit_snan",
       "locationScope": "both",
       "title": {
-        "en": "Tritiya Shahi / Amrit Snan",
-        "hi": "तृतीय शाही / अमृत स्नान",
-        "mr": "तृतीय शाही / अमृत स्नान"
+        "en": "First Amrit Snan",
+        "hi": "प्रथम अमृत स्नान",
+        "mr": "पहिले अमृत स्नान"
       },
       "traditionalContext": {
-        "en": "Concluding major Shahi Snan milestone of the principal bathing season, subject to distinct Akhara schedules in Nashik and Trimbakeshwar.",
-        "hi": "प्रमुख स्नान काल का अंतिम मुख्य शाही स्नान पर्व, जो नासिक एवं त्र्यंबकेश्वर में अखाड़ों के निर्धारित क्रम के अनुसार संपन्न होता है।",
-        "mr": "प्रमुख स्नान काळातील तिसरे आणि मुख्य शाही स्नान पर्व, जे नाशिक व त्र्यंबकेश्वरमध्ये आखाड्यांच्या स्वतंत्र वेळापत्रकानुसार होते."
+        "en": "Opening grand Amrit Snan across the Godavari ghats at Nashik and Kushavarta Kund at Trimbakeshwar.",
+        "hi": "नासिक के गोदावरी घाटों और त्र्यंबकेश्वर के कुशावर्त कुंड में सिंहास्थ का प्रथम महा अमृत स्नान।",
+        "mr": "नाशिकमधील गोदावरी घाट आणि त्र्यंबकेश्वरच्या कुशावर्त कुंडातील सिंहस्थाचे पहिले महा अमृत स्नान."
       },
-      "dateIso": null,
+      "dateIso": "2027-08-02",
+      "endDateIso": null,
       "dateDisplay": {
-        "en": "2027 Date Pending Official Announcement",
-        "hi": "2027 तिथि आधिकारिक घोषणा प्रतीक्षित",
-        "mr": "२०२७ तारीख अधिकृत घोषणा प्रतीक्षित"
+        "en": "2 Aug 2027",
+        "hi": "2 अगस्त 2027",
+        "mr": "२ ऑगस्ट २०२७"
       },
-      "source": "Awaiting Official Nashik–Trimbakeshwar Simhastha 2027 Gazette & Akhada Parishad Schedule",
-      "verifiedAt": null,
-      "status": "unverified_placeholder"
+      "source": "Nashik–Trimbakeshwar Simhastha Kumbh Official Calendar (2026–2028)",
+      "verifiedAt": "2026-10-31",
+      "status": "official"
     },
     {
-      "id": "parva-snan-windows",
+      "id": "shravan-purnima-2027",
       "sequenceOrder": 5,
+      "category": "parva_snan",
       "locationScope": "both",
       "title": {
-        "en": "Auspicious Parva Snan Days (Purnima, Amavasya & Ekadashi)",
-        "hi": "अन्य पावन पर्व स्नान दिवस (पूर्णिमा, अमावस्या एवं एकादशी)",
-        "mr": "इतर मंगल पर्वणी स्नाने (पौर्णिमा, अमावस्या व एकादशी)"
+        "en": "Shravan Purnima",
+        "hi": "श्रावण पूर्णिमा",
+        "mr": "श्रावण पौर्णिमा"
       },
       "traditionalContext": {
-        "en": "Throughout the Simhastha year, lunar milestones offer quieter and spiritually resonant bathing windows for pilgrims seeking reflection outside peak Shahi Snan hours.",
-        "hi": "पूरे सिंहस्थ वर्ष के दौरान पूर्णिमा, अमावस्या और एकादशी जैसे पर्व श्रद्धालुओं को प्रमुख शाही स्नान के अतिरिक्त शांत एवं भक्तिपूर्ण स्नान का अवसर प्रदान करते हैं।",
-        "mr": "संपूर्ण सिंहस्थ वर्षभरात पौर्णिमा, अमावस्या आणि एकादशी यांसारख्या पर्वण्या भाविकांना मुख्य शाही स्नानाच्या गर्दीव्यतिरिक्त शांत व भक्तिमय स्नानाची संधी देतात."
+        "en": "Sacred full-moon Parva Snan along the holy waters of the Godavari.",
+        "hi": "पावन गोदावरी तट पर श्रावण पूर्णिमा का विशेष पर्व स्नान।",
+        "mr": "पवित्र गोदावरी तीरावरील श्रावण पौर्णिमेचे मंगल पर्वणी स्नान."
       },
-      "dateIso": null,
+      "dateIso": "2027-08-17",
+      "endDateIso": null,
       "dateDisplay": {
-        "en": "Full Panchang Schedule Pending Official Release",
-        "hi": "पूर्ण पंचांग सूची आधिकारिक प्रकाशन प्रतीक्षित",
-        "mr": "संपूर्ण पंचांग यादी अधिकृत प्रकाशनाच्या प्रतीक्षेत"
+        "en": "17 Aug 2027",
+        "hi": "17 अगस्त 2027",
+        "mr": "१७ ऑगस्ट २०२७"
       },
-      "source": "Awaiting Official Nashik–Trimbakeshwar Simhastha 2027 Gazette & Akhada Parishad Schedule",
-      "verifiedAt": null,
-      "status": "unverified_placeholder"
+      "source": "Nashik–Trimbakeshwar Simhastha Kumbh Official Calendar (2026–2028)",
+      "verifiedAt": "2026-10-31",
+      "status": "official"
+    },
+    {
+      "id": "second-amrit-snan-2027",
+      "sequenceOrder": 6,
+      "category": "amrit_snan",
+      "locationScope": "both",
+      "title": {
+        "en": "Second (Main) Amrit Snan",
+        "hi": "द्वितीय (मुख्य) अमृत स्नान",
+        "mr": "दुसरे (मुख्य) अमृत स्नान"
+      },
+      "traditionalContext": {
+        "en": "The principal Amrit Snan observance of Simhastha 2027 held across Nashik and Trimbakeshwar.",
+        "hi": "नासिक एवं त्र्यंबकेश्वर में संपन्न होने वाला सिंहस्थ 2027 का मुख्य एवं सबसे बड़ा अमृत स्नान पर्व।",
+        "mr": "नाशिक आणि त्र्यंबकेश्वर येथे होणारे सिंहस्थ २०२७ चे प्रमुख महा अमृत स्नान पर्व."
+      },
+      "dateIso": "2027-08-31",
+      "endDateIso": null,
+      "dateDisplay": {
+        "en": "31 Aug 2027",
+        "hi": "31 अगस्त 2027",
+        "mr": "३१ ऑगस्ट २०२७"
+      },
+      "source": "Nashik–Trimbakeshwar Simhastha Kumbh Official Calendar (2026–2028)",
+      "verifiedAt": "2026-10-31",
+      "status": "official"
+    },
+    {
+      "id": "rishi-panchami-2027",
+      "sequenceOrder": 7,
+      "category": "parva_snan",
+      "locationScope": "both",
+      "title": {
+        "en": "Rishi Panchami",
+        "hi": "ऋषि पंचमी",
+        "mr": "ऋषी पंचमी"
+      },
+      "traditionalContext": {
+        "en": "Quiet devotional Parva Snan honoring the Saptarishi sages across the riverfront sanctuaries.",
+        "hi": "सप्तर्षियों की स्मृति में गोदावरी तट पर ऋषि पंचमी का पावन पर्व स्नान।",
+        "mr": "सप्तर्षींच्या स्मरणार्थ गोदावरी तीरावरील ऋषी पंचमीचे पवित्र स्नान."
+      },
+      "dateIso": "2027-09-05",
+      "endDateIso": null,
+      "dateDisplay": {
+        "en": "5 Sep 2027",
+        "hi": "5 सितंबर 2027",
+        "mr": "५ सप्टेंबर २०२७"
+      },
+      "source": "Nashik–Trimbakeshwar Simhastha Kumbh Official Calendar (2026–2028)",
+      "verifiedAt": "2026-10-31",
+      "status": "official"
+    },
+    {
+      "id": "third-amrit-snan-nashik-2027",
+      "sequenceOrder": 8,
+      "category": "amrit_snan",
+      "locationScope": "nashik",
+      "title": {
+        "en": "Third Amrit Snan (Nashik)",
+        "hi": "तृतीय अमृत स्नान (नासिक)",
+        "mr": "तिसरे अमृत स्नान (नाशिक)"
+      },
+      "traditionalContext": {
+        "en": "Concluding major Amrit Snan date scheduled at Nashik Ramkund and Panchavati ghats.",
+        "hi": "नासिक के रामकुंड और पंचवटी घाटों पर आयोजित तृतीय प्रमुख अमृत स्नान।",
+        "mr": "नाशिकच्या रामकुंड व पंचवटी घाटांवरील तिसरे प्रमुख अमृत स्नान."
+      },
+      "dateIso": "2027-09-11",
+      "endDateIso": null,
+      "dateDisplay": {
+        "en": "11 Sep 2027",
+        "hi": "11 सितंबर 2027",
+        "mr": "११ सप्टेंबर २०२७"
+      },
+      "source": "Nashik–Trimbakeshwar Simhastha Kumbh Official Calendar (2026–2028)",
+      "verifiedAt": "2026-10-31",
+      "status": "official"
+    },
+    {
+      "id": "third-amrit-snan-trimbakeshwar-2027",
+      "sequenceOrder": 9,
+      "category": "amrit_snan",
+      "locationScope": "trimbakeshwar",
+      "title": {
+        "en": "Third Amrit Snan (Trimbakeshwar)",
+        "hi": "तृतीय अमृत स्नान (त्र्यंबकेश्वर)",
+        "mr": "तिसरे अमृत स्नान (त्र्यंबकेश्वर)"
+      },
+      "traditionalContext": {
+        "en": "Concluding major Amrit Snan observance at sacred Kushavarta Kund in Trimbakeshwar.",
+        "hi": "त्र्यंबकेश्वर के पावन कुशावर्त कुंड में संपन्न होने वाला तृतीय प्रमुख अमृत स्नान।",
+        "mr": "त्र्यंबकेश्वरच्या पवित्र कुशावर्त कुंडातील तिसरे प्रमुख अमृत स्नान."
+      },
+      "dateIso": "2027-09-12",
+      "endDateIso": null,
+      "dateDisplay": {
+        "en": "12 Sep 2027",
+        "hi": "12 सितंबर 2027",
+        "mr": "१२ सप्टेंबर २०२७"
+      },
+      "source": "Nashik–Trimbakeshwar Simhastha Kumbh Official Calendar (2026–2028)",
+      "verifiedAt": "2026-10-31",
+      "status": "official"
+    },
+    {
+      "id": "kartik-purnima-2027",
+      "sequenceOrder": 10,
+      "category": "parva_snan",
+      "locationScope": "both",
+      "title": {
+        "en": "Kartik Purnima",
+        "hi": "कार्तिक पूर्णिमा",
+        "mr": "कार्तिक पौर्णिमा"
+      },
+      "traditionalContext": {
+        "en": "Auspicious Kartik full-moon Parva Snan accompanied by evening lamp offerings along the ghats.",
+        "hi": "दीपदान और भक्तिमय स्नान के साथ गोदावरी तट पर कार्तिक पूर्णिमा पर्व।",
+        "mr": "दीपदान आणि भक्तिमय स्नानासह गोदावरी काठावरील कार्तिक पौर्णिमा पर्व."
+      },
+      "dateIso": "2027-11-14",
+      "endDateIso": null,
+      "dateDisplay": {
+        "en": "14 Nov 2027",
+        "hi": "14 नवंबर 2027",
+        "mr": "१४ नोव्हेंबर २०२७"
+      },
+      "source": "Nashik–Trimbakeshwar Simhastha Kumbh Official Calendar (2026–2028)",
+      "verifiedAt": "2026-10-31",
+      "status": "official"
+    },
+    {
+      "id": "mauni-amavasya-2028",
+      "sequenceOrder": 11,
+      "category": "parva_snan",
+      "locationScope": "both",
+      "title": {
+        "en": "Mauni Amavasya",
+        "hi": "मौनी अमावस्या",
+        "mr": "मौनी अमावास्या"
+      },
+      "traditionalContext": {
+        "en": "Contemplative new-moon Parva Snan observed in silent prayer during the extended Simhastha year.",
+        "hi": "सिंहस्थ वर्ष के दौरान मौन साधना और पावन स्नान का मौनी अमावस्या पर्व।",
+        "mr": "सिंहस्थ वर्षातील मौन साधना आणि पवित्र स्नानाची मौनी अमावास्या पर्वणी."
+      },
+      "dateIso": "2028-01-26",
+      "endDateIso": null,
+      "dateDisplay": {
+        "en": "26 Jan 2028",
+        "hi": "26 जनवरी 2028",
+        "mr": "२६ जानेवारी २०२८"
+      },
+      "source": "Nashik–Trimbakeshwar Simhastha Kumbh Official Calendar (2026–2028)",
+      "verifiedAt": "2026-10-31",
+      "status": "official"
+    },
+    {
+      "id": "mahashivratri-2028",
+      "sequenceOrder": 12,
+      "category": "parva_snan",
+      "locationScope": "both",
+      "title": {
+        "en": "Mahashivratri",
+        "hi": "महाशिवरात्रि",
+        "mr": "महाशिवरात्री"
+      },
+      "traditionalContext": {
+        "en": "Major Shaiva Parva Snan carrying deep reverence around Trimbakeshwar Jyotirlinga and Godavari banks.",
+        "hi": "त्र्यंबकेश्वर ज्योतिर्लिंग और गोदावरी तट पर भक्तिमय महाशिवरात्रि पर्व स्नान।",
+        "mr": "त्र्यंबकेश्वर ज्योतिर्लिंग आणि गोदावरी तीरावरील भक्तिमय महाशिवरात्री पर्व स्नान."
+      },
+      "dateIso": "2028-02-23",
+      "endDateIso": null,
+      "dateDisplay": {
+        "en": "23 Feb 2028",
+        "hi": "23 फरवरी 2028",
+        "mr": "२३ फेब्रुवारी २०२८"
+      },
+      "source": "Nashik–Trimbakeshwar Simhastha Kumbh Official Calendar (2026–2028)",
+      "verifiedAt": "2026-10-31",
+      "status": "official"
+    },
+    {
+      "id": "ganga-dussehra-2028",
+      "sequenceOrder": 13,
+      "category": "parva_snan",
+      "locationScope": "both",
+      "title": {
+        "en": "Ganga Dussehra",
+        "hi": "गंगा दशहरा",
+        "mr": "गंगा दसरा"
+      },
+      "traditionalContext": {
+        "en": "Sacred river reverence Parva Snan window spanning Jyeshtha Shukla into early June.",
+        "hi": "पावन नदी वंदना के साथ गंगा दशहरा पर्व स्नान अवधि।",
+        "mr": "पवित्र नदी वंदनेसह गंगा दसरा पर्व स्नान कालावधी."
+      },
+      "dateIso": "2028-05-25",
+      "endDateIso": "2028-06-02",
+      "dateDisplay": {
+        "en": "25 May – 2 Jun 2028",
+        "hi": "25 मई – 2 जून 2028",
+        "mr": "२५ मे – २ जून २०२८"
+      },
+      "source": "Nashik–Trimbakeshwar Simhastha Kumbh Official Calendar (2026–2028)",
+      "verifiedAt": "2026-10-31",
+      "status": "official"
+    },
+    {
+      "id": "dhwaj-avtaran-2028",
+      "sequenceOrder": 14,
+      "category": "milestone",
+      "locationScope": "both",
+      "title": {
+        "en": "Dhwaj Avtaran (Closing)",
+        "hi": "ध्वज अवतरण (समापन)",
+        "mr": "ध्वज अवतरण (समारोप)"
+      },
+      "traditionalContext": {
+        "en": "Ceremonial lowering of the Simhastha flag across Nashik and Trimbakeshwar concluding the 2026–2028 Kumbh cycle.",
+        "hi": "नासिक और त्र्यंबकेश्वर में 2026–2028 सिंहस्थ कुंभ चक्र के समापन का पारंपरिक ध्वज अवतरण।",
+        "mr": "नाशिक आणि त्र्यंबकेश्वरमध्ये २०२६–२०२८ सिंहस्थ कुंभ पर्वाची सांगता करणारा ध्वज अवतरण विधी."
+      },
+      "dateIso": "2028-07-24",
+      "endDateIso": null,
+      "dateDisplay": {
+        "en": "24 Jul 2028",
+        "hi": "24 जुलाई 2028",
+        "mr": "२४ जुलै २०२८"
+      },
+      "source": "Nashik–Trimbakeshwar Simhastha Kumbh Official Calendar (2026–2028)",
+      "verifiedAt": "2026-10-31",
+      "status": "official"
     }
   ]
 }

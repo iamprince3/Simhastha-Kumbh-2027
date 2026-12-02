@@ -1,0 +1,26 @@
+{
+  "name": "Simhastha Kumbh 2027 — Nashik & Trimbakeshwar",
+  "short_name": "Simhastha 2027",
+  "description": "Trilingual cultural, ghat orientation, Snan reference calendar, and offline pilgrim guide for the Nashik–Trimbakeshwar Simhastha Kumbh 2027.",
+  "start_url": "/en",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FBF6EC",
+  "theme_color": "#FBF6EC",
+  "categories": ["travel", "navigation", "lifestyle"],
+  "icons": [
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

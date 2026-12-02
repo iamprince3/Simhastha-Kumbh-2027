@@ -1,26 +1,212 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+:root,
+html[data-atmosphere="daylight"] {
+  --river-night: #f7f1e6;
+  --ghat-stone: #efe4d2;
+  --ink: #fbf6ec;
+  --sacred-ivory: #1e1610;
+  --muted-ash: #5c4a3a;
+  --diya-gold: #d97706;
+  --diya-ember: #c2410c;
+  --saffron: #b45309;
+  --hairline: rgba(30, 22, 16, 0.14);
+  --hairline-gold: rgba(217, 119, 6, 0.38);
+  --tod-scrim: 0.08;
+
+  /* Sunlit Ivory & Warm Sandstone Liquid Glass Tokens */
+  --glass-surface: rgba(255, 250, 243, 0.78);
+  --glass-surface-strong: rgba(255, 250, 243, 0.88);
+  --glass-surface-subtle: rgba(255, 249, 240, 0.58);
+  --glass-border-top: rgba(255, 255, 255, 0.75);
+  --glass-border-outer: rgba(255, 255, 255, 0.55);
+  --glass-shadow: 0 18px 46px -14px rgba(120, 72, 24, 0.16), 0 4px 14px -4px rgba(30, 22, 16, 0.07);
+  --glass-pill-active-bg: linear-gradient(135deg, #d97706 0%, #c2410c 100%);
+  --glass-pill-active-fg: #fffbf5;
+  --hero-scrim-color: rgba(255, 250, 243, 0.24);
+  --backdrop-blur: blur(32px) saturate(190%);
+  --spring-ease: cubic-bezier(0.32, 1.18, 0.36, 1);
+}
+
+html[data-atmosphere="maha-aarti"] {
+  --river-night: #12101a;
+  --ghat-stone: #1c1826;
+  --ink: #14101a;
+  --sacred-ivory: #f3ebdd;
+  --muted-ash: #c7bdb2;
+  --diya-gold: #f5b544;
+  --diya-ember: #ff8a2b;
+  --saffron: #ff9933;
+  --hairline: rgba(243, 235, 221, 0.16);
+  --hairline-gold: rgba(245, 181, 68, 0.32);
+
+  /* Warm Candlelit Translucent Liquid Glass (never flat pitch black) */
+  --glass-surface: rgba(18, 15, 24, 0.72);
+  --glass-surface-strong: rgba(18, 15, 24, 0.84);
+  --glass-surface-subtle: rgba(24, 20, 32, 0.56);
+  --glass-border-top: rgba(245, 181, 68, 0.34);
+  --glass-border-outer: rgba(245, 181, 68, 0.24);
+  --glass-shadow: 0 22px 52px -14px rgba(10, 6, 18, 0.62), 0 0 24px -6px rgba(245, 181, 68, 0.16);
+  --glass-pill-active-bg: linear-gradient(135deg, #f5b544 0%, #ff8a2b 100%);
+  --glass-pill-active-fg: #1a120a;
+  --hero-scrim-color: rgba(18, 15, 24, 0.34);
+  --backdrop-blur: blur(32px) saturate(190%);
+  --spring-ease: cubic-bezier(0.32, 1.18, 0.36, 1);
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-river-night: var(--river-night);
+  --color-ghat-stone: var(--ghat-stone);
+  --color-ink: var(--ink);
+  --color-sacred-ivory: var(--sacred-ivory);
+  --color-muted-ash: var(--muted-ash);
+  --color-diya-gold: var(--diya-gold);
+  --color-diya-ember: var(--diya-ember);
+  --color-saffron: var(--saffron);
+  --font-display: var(--font-locale-display);
+  --font-sans: var(--font-locale-sans);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html[data-locale="en"] {
+  --font-locale-display: var(--font-cormorant), Georgia, "Times New Roman", serif;
+  --font-locale-sans: var(--font-inter), var(--font-noto-devanagari), system-ui, sans-serif;
+  --leading-display: 1.06;
+  --leading-body: 1.65;
+}
+
+html[data-locale="hi"] {
+  --font-locale-display: var(--font-tiro-hi), var(--font-noto-devanagari), Georgia, serif;
+  --font-locale-sans: var(--font-noto-devanagari), var(--font-inter), system-ui, sans-serif;
+  --leading-display: 1.28;
+  --leading-body: 1.78;
+}
+
+html[data-locale="mr"] {
+  --font-locale-display: var(--font-tiro-mr), var(--font-noto-devanagari), Georgia, serif;
+  --font-locale-sans: var(--font-noto-devanagari), var(--font-inter), system-ui, sans-serif;
+  --leading-display: 1.28;
+  --leading-body: 1.78;
+}
+
+html {
+  background-color: var(--ink);
+  color: var(--sacred-ivory);
+  font-family: var(--font-locale-sans);
+  line-height: var(--leading-body);
+  scroll-behavior: auto;
+  overflow-x: clip;
+  transition: background-color 480ms ease, color 480ms ease;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--river-night);
+  color: var(--sacred-ivory);
+  font-family: var(--font-locale-sans);
+  line-height: var(--leading-body);
+  min-height: 100dvh;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color 480ms ease, color 480ms ease;
+}
+
+.font-display-editorial {
+  font-family: var(--font-locale-display);
+  line-height: var(--leading-display);
+}
+
+.hairline-divider {
+  border-color: var(--hairline);
+}
+
+.hairline-gold {
+  border-color: var(--hairline-gold);
+}
+
+/* Liquid Glass Surfaces & Spring Depth Morphs */
+.liquid-glass-surface {
+  background: var(--glass-surface);
+  -webkit-backdrop-filter: var(--backdrop-blur);
+  backdrop-filter: var(--backdrop-blur);
+  border: 1px solid var(--glass-border-outer);
+  border-top-color: var(--glass-border-top);
+  box-shadow: var(--glass-shadow);
+  transition:
+    background 420ms ease,
+    border-color 420ms ease,
+    box-shadow 420ms ease,
+    transform 440ms var(--spring-ease),
+    opacity 320ms ease;
+}
+
+.liquid-glass-strong {
+  background: var(--glass-surface-strong);
+  -webkit-backdrop-filter: var(--backdrop-blur);
+  backdrop-filter: var(--backdrop-blur);
+  border: 1px solid var(--glass-border-outer);
+  border-top-color: var(--glass-border-top);
+  box-shadow: var(--glass-shadow);
+  transition:
+    background 420ms ease,
+    border-color 420ms ease,
+    box-shadow 420ms ease,
+    transform 440ms var(--spring-ease),
+    opacity 320ms ease;
+}
+
+.liquid-glass-subtle {
+  background: var(--glass-surface-subtle);
+  -webkit-backdrop-filter: var(--backdrop-blur);
+  backdrop-filter: var(--backdrop-blur);
+  border: 1px solid var(--glass-border-outer);
+  transition:
+    background 420ms ease,
+    border-color 420ms ease,
+    transform 440ms var(--spring-ease);
+}
+
+.liquid-glass-pill-active {
+  background: var(--glass-pill-active-bg);
+  color: var(--glass-pill-active-fg);
+}
+
+.spatial-stage-viewport {
+  transform-origin: center center;
+  will-change: transform, border-radius, filter;
+  transition:
+    transform 520ms var(--spring-ease),
+    border-radius 520ms var(--spring-ease),
+    filter 420ms ease;
+}
+
+.spatial-stage-viewport[data-spatial-recede="true"] {
+  transform: scale(0.965);
+  border-radius: 24px;
+  overflow: hidden;
+  filter: saturate(0.92) brightness(0.94);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .liquid-glass-surface,
+  .liquid-glass-strong,
+  .spatial-stage-viewport {
+    transition-duration: 120ms;
+  }
+}
+
+::selection {
+  background-color: rgba(217, 119, 6, 0.24);
+  color: var(--sacred-ivory);
+}
+
+/* Focus visibility for keyboard navigation */
+:focus-visible {
+  outline: 2px solid var(--diya-gold);
+  outline-offset: 3px;
+}
+
+/* Subtle Lenis compatibility */
+html.lenis,
+html.lenis body {
+  height: auto;
 }
