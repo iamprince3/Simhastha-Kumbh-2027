@@ -8,8 +8,12 @@ export interface PbrMaterialBundle {
   terracotta: THREE.MeshStandardMaterial;
   antiqueBrass: THREE.MeshStandardMaterial;
   hammeredGold: THREE.MeshStandardMaterial;
+  limePlaster: THREE.MeshStandardMaterial;
+  carvedWood: THREE.MeshStandardMaterial;
+  windowGlow: THREE.MeshStandardMaterial;
   bark: THREE.MeshStandardMaterial;
   banyanLeafCard: THREE.MeshStandardMaterial;
+  foliageTimeUniform: { value: number };
   asphaltRoad: THREE.MeshStandardMaterial;
   kerbStone: THREE.MeshStandardMaterial;
   cottonWick: THREE.MeshStandardMaterial;
@@ -601,11 +605,35 @@ export function createPbrMaterialBundle(
   const hammeredGold = new THREE.MeshStandardMaterial({
     color: "#F8C350",
     emissive: "#D97706",
-    emissiveIntensity: 0.2,
+    emissiveIntensity: 0.18,
     normalMap: basaltNormal,
     normalScale: new THREE.Vector2(0.18, 0.18),
-    roughness: 0.18,
-    metalness: 0.94,
+    roughness: 0.24,
+    metalness: 0.9,
+  });
+
+  const limePlaster = new THREE.MeshStandardMaterial({
+    color: "#F3E4CB",
+    normalMap: terrainNormalMap,
+    normalScale: new THREE.Vector2(0.28, 0.28),
+    roughness: 0.86,
+    metalness: 0.02,
+  });
+
+  const carvedWood = new THREE.MeshStandardMaterial({
+    color: "#4B301E",
+    normalMap: basaltNormal,
+    normalScale: new THREE.Vector2(0.45, 0.45),
+    roughness: 0.78,
+    metalness: 0.04,
+  });
+
+  const windowGlow = new THREE.MeshStandardMaterial({
+    color: "#1B2432",
+    emissive: "#FFAA4C",
+    emissiveIntensity: 0.05,
+    roughness: 0.35,
+    metalness: 0.15,
   });
 
   const bark = new THREE.MeshStandardMaterial({
@@ -616,13 +644,28 @@ export function createPbrMaterialBundle(
     metalness: 0.02,
   });
 
+  const foliageTimeUniform = { value: 0 };
   const banyanLeafCard = new THREE.MeshStandardMaterial({
     map: leafAlbedo,
-    alphaTest: 0.4,
+    alphaTest: 0.45,
     side: THREE.DoubleSide,
     roughness: 0.7,
     metalness: 0.02,
   });
+  banyanLeafCard.onBeforeCompile = (shader) => {
+    shader.uniforms.uWindTime = foliageTimeUniform;
+    shader.vertexShader =
+      "uniform float uWindTime;\n" +
+      shader.vertexShader.replace(
+        "#include <begin_vertex>",
+        `#include <begin_vertex>
+        float canopyHeight = clamp(position.y + 0.5, 0.0, 1.4);
+        float breeze = sin(uWindTime * 1.45 + position.x * 2.1 + position.z * 1.7) * 0.07 * canopyHeight;
+        float flutter = cos(uWindTime * 2.8 + position.y * 3.4) * 0.025 * canopyHeight;
+        transformed.x += breeze + flutter;
+        transformed.z += breeze * 0.65;`
+      );
+  };
 
   const asphaltRoad = new THREE.MeshStandardMaterial({
     map: asphaltAlbedo,
@@ -663,6 +706,9 @@ export function createPbrMaterialBundle(
     terracotta,
     antiqueBrass,
     hammeredGold,
+    limePlaster,
+    carvedWood,
+    windowGlow,
     bark,
     banyanLeafCard,
     asphaltRoad,
@@ -679,8 +725,12 @@ export function createPbrMaterialBundle(
     terracotta,
     antiqueBrass,
     hammeredGold,
+    limePlaster,
+    carvedWood,
+    windowGlow,
     bark,
     banyanLeafCard,
+    foliageTimeUniform,
     asphaltRoad,
     kerbStone,
     cottonWick,

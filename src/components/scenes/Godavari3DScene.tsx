@@ -60,6 +60,8 @@ import {
   type HighlightCorridorKey,
 } from "./nashikCityAndRoads";
 import { createAncientStructures } from "./ancientStructures";
+import { createHeritageBuildings } from "./heritageBuildings";
+import { createSacredFoliage } from "./sacredFoliage";
 import {
   createGodRayUniforms,
   createRiverMistUniforms,
@@ -293,8 +295,9 @@ const RIVER_FRAGMENT_SHADER = /* glsl */ `
     float hD = rippleHeight(p - vec2(0.0, eps), uTime);
     float hU = rippleHeight(p + vec2(0.0, eps), uTime);
 
-    float cap1 = (vnoise(p * 0.85 + vec2(flow * 0.22, flow * 0.12)) - 0.5) * 0.032 * uWaveDetail;
-    float cap2 = (vnoise(p * 1.90 + vec2(-flow * 0.18, flow * 0.26)) - 0.5) * 0.02 * uWaveDetail;
+    float cap1 = (vnoise(p * 0.85 + vec2(-flow * 0.48, flow * 0.08)) - 0.5) * 0.036 * uWaveDetail;
+    float cap2 = (vnoise(p * 1.90 + vec2(-flow * 0.72, -flow * 0.14)) - 0.5) * 0.024 * uWaveDetail;
+    float currentStreak = smoothstep(0.66, 0.92, vnoise(vec2(p.x * 0.14 - flow * 0.55, p.y * 1.35))) * 0.12 * uFoamEnabled;
 
     vec2 ripGrad;
     float ripH = evalInteractiveRipples(p, uTime, ripGrad);
@@ -349,6 +352,7 @@ const RIVER_FRAGMENT_SHADER = /* glsl */ `
 
     color += uSunColor * (mirrorSunGlint + crispSunSpec * (0.48 + 0.65 * uSunIntensity)) * sunAbove;
     color += uWaterHorizonColor * wideSunSpec * 0.24 * uSunIntensity * sunAbove;
+    color += mix(uWaterHorizonColor, vec3(0.98, 0.96, 0.90), 0.55) * currentStreak * (0.35 + 0.65 * sunAbove);
 
     // Synchronized serene lunar reflection path
     if (uNightFactor > 0.01) {
@@ -1214,6 +1218,12 @@ export function Godavari3DScene({
       initialPreset.tier === "ultra"
     );
     scene.add(ancientStructures.group);
+
+    const heritageBuildings = createHeritageBuildings(pbrMats);
+    scene.add(heritageBuildings.group);
+
+    const sacredFoliage = createSacredFoliage(pbrMats);
+    scene.add(sacredFoliage.group);
 
     const ghatsGroup = new THREE.Group();
     scene.add(ghatsGroup);
@@ -3137,6 +3147,8 @@ export function Godavari3DScene({
 
       flameUniforms.uTime.value = elapsed;
       flameUniforms.uDiyaVisibility.value = atmo.diyaVisibility;
+      sacredFoliage.update(elapsed);
+      heritageBuildings.updateAtmosphere(atmo.nightFactor);
 
       pointerVelSmoothed.lerp(pointerVelTarget, Math.min(1, dt * 8.0));
       pointerVelTarget.multiplyScalar(Math.exp(-5.0 * dt));
@@ -3346,6 +3358,8 @@ export function Godavari3DScene({
       scene.environment = null;
       hdriManager.dispose();
       ancientStructures.dispose();
+      heritageBuildings.dispose();
+      sacredFoliage.dispose();
       nashikCity.dispose();
       nashikTerrain.dispose();
       roadCorridor.dispose();

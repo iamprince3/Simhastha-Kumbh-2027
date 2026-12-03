@@ -4,6 +4,8 @@ import {
   type GhatAnchorId,
 } from "@/lib/scene/landmarkCoords";
 
+export type UiClickVariant = "soft" | "primary" | "nav";
+
 export interface AudioMixWeights {
   river: number;
   birds: number;
@@ -117,6 +119,7 @@ export class SoundscapeEngine {
   private riverSource: AudioBufferSourceNode | null = null;
   private riverDeepLfo: OscillatorNode | null = null;
   private riverLapLfo: OscillatorNode | null = null;
+  private riverFoamLfo: OscillatorNode | null = null;
 
   private droneOscs: OscillatorNode[] = [];
   private droneLfo: OscillatorNode | null = null;
@@ -127,6 +130,7 @@ export class SoundscapeEngine {
   private shankhTimer: number | null = null;
   private shankhEntryTimer: number | null = null;
   private suspendTimer: number | null = null;
+  private uiClickSuspendTimer: number | null = null;
 
   private isDisposed = false;
   private isPlaying = false;
@@ -138,6 +142,7 @@ export class SoundscapeEngine {
   private lastWeights: AudioMixWeights = sampleAudioWeightsAtPhase(0.08);
   private lastFocusCueAt = 0;
   private lastDropletCueAt = 0;
+  private lastUiClickAt = 0;
   private lastRemoteDiyaCueAt = 0;
   private lastShankhAt = -999999;
   private wasInMahaAartiBand = false;
@@ -186,7 +191,7 @@ export class SoundscapeEngine {
     this.dryBus = dryBus;
 
     const convolver = ctx.createConvolver();
-    convolver.buffer = this.createReverbImpulse(ctx, 2.2);
+    convolver.buffer = this.createReverbImpulse(ctx, 2.6);
     this.convolver = convolver;
 
     const reverbReturn = ctx.createGain();
@@ -344,6 +349,28 @@ export class SoundscapeEngine {
     lapLfoDepth.connect(lapFilter.frequency);
     lapLfo.start();
     this.riverLapLfo = lapLfo;
+
+    // Crystalline water ripple & ghat-step foam sparkle
+    const foamFilter = ctx.createBiquadFilter();
+    foamFilter.type = "bandpass";
+    foamFilter.frequency.setValueAtTime(2450, ctx.currentTime);
+    foamFilter.Q.setValueAtTime(1.65, ctx.currentTime);
+
+    const foamGain = ctx.createGain();
+    foamGain.gain.setValueAtTime(0.038, ctx.currentTime);
+    riverSrc.connect(foamFilter);
+    foamFilter.connect(foamGain);
+    foamGain.connect(riverLapGain);
+
+    const foamLfo = ctx.createOscillator();
+    foamLfo.type = "sine";
+    foamLfo.frequency.setValueAtTime(0.27, ctx.currentTime);
+    const foamLfoDepth = ctx.createGain();
+    foamLfoDepth.gain.setValueAtTime(620, ctx.currentTime);
+    foamLfo.connect(foamLfoDepth);
+    foamLfoDepth.connect(foamFilter.frequency);
+    foamLfo.start();
+    this.riverFoamLfo = foamLfo;
 
     riverSrc.start();
     this.riverSource = riverSrc;
@@ -872,9 +899,10 @@ export class SoundscapeEngine {
     if (!ctx || !targetNode) return;
 
     const now = ctx.currentTime;
-    const ratios = [1.0, 2.0, 2.76, 4.07, 5.43];
-    const amps = [1.0, 0.55, 0.34, 0.18, 0.09];
-    const decays = [4.6, 3.6, 2.8, 2.0, 1.45];
+    // Cast bronze (kansa) inharmonic partials with slight asymmetric beating
+    const ratios = [1.0, 1.0032, 2.0, 2.756, 4.07, 5.43];
+    const amps = [0.92, 0.34, 0.52, 0.32, 0.16, 0.08];
+    const decays = [4.8, 4.2, 3.6, 2.8, 2.0, 1.4];
 
     ratios.forEach((ratio, idx) => {
       const osc = ctx.createOscillator();
@@ -884,7 +912,7 @@ export class SoundscapeEngine {
       const env = ctx.createGain();
       const partialPeak = Math.max(0.0005, peakAmp * amps[idx]);
       env.gain.setValueAtTime(0.0001, now);
-      env.gain.linearRampToValueAtTime(partialPeak, now + 0.007);
+      env.gain.linearRampToValueAtTime(partialPeak, now + 0.0045);
       env.gain.exponentialRampToValueAtTime(0.0001, now + decays[idx]);
 
       osc.connect(env);
@@ -892,6 +920,27 @@ export class SoundscapeEngine {
       osc.start(now);
       osc.stop(now + decays[idx] + 0.08);
     });
+
+    // Soft wooden/brass clapper strike transient (2ms)
+    if (this.noiseBuffer) {
+      const strike = ctx.createBufferSource();
+      strike.buffer = this.noiseBuffer;
+      const bp = ctx.createBiquadFilter();
+      bp.type = "bandpass";
+      bp.frequency.setValueAtTime(Math.min(4800, fundamentalHz * 4.5), now);
+      bp.Q.setValueAtTime(2.4, now);
+
+      const sEnv = ctx.createGain();
+      sEnv.gain.setValueAtTime(0.0001, now);
+      sEnv.gain.linearRampToValueAtTime(Math.max(0.001, peakAmp * 0.42), now + 0.0015);
+      sEnv.gain.exponentialRampToValueAtTime(0.0001, now + 0.018);
+
+      strike.connect(bp);
+      bp.connect(sEnv);
+      sEnv.connect(targetNode);
+      strike.start(now);
+      strike.stop(now + 0.025);
+    }
   }
 
   public playGhatFocusCue(ghatId: GhatAnchorId): void {
@@ -918,30 +967,30 @@ export class SoundscapeEngine {
   }
 
   /**
-   * Whisper-soft liquid water droplet shimmer when tapping directly on the river.
-   * Debounced at 400ms and fires only when ambient Soundscape is active.
+   * Realistic Minnaert water-bubble resonance chirp + crisp micro-splash
+   * when tapping directly on the Godavari river.
    */
   public playWaterDropletCue(): void {
     if (!this.isPlaying || this.isHidden || !this.ctx || !this.reverbBus) return;
     const nowMs = performance.now();
-    if (nowMs - this.lastDropletCueAt < 400) return;
+    if (nowMs - this.lastDropletCueAt < 320) return;
     this.lastDropletCueAt = nowMs;
 
     const ctx = this.ctx;
     const now = ctx.currentTime;
     const osc = ctx.createOscillator();
     osc.type = "sine";
-    const fStart = 680 + Math.random() * 140;
+    const fStart = 440 + Math.random() * 190;
     osc.frequency.setValueAtTime(fStart, now);
-    osc.frequency.exponentialRampToValueAtTime(fStart * 1.48, now + 0.09);
+    osc.frequency.exponentialRampToValueAtTime(fStart * 2.35, now + 0.044);
 
     const env = ctx.createGain();
     env.gain.setValueAtTime(0.0001, now);
-    env.gain.linearRampToValueAtTime(0.028, now + 0.012);
-    env.gain.exponentialRampToValueAtTime(0.0001, now + 0.14);
+    env.gain.linearRampToValueAtTime(0.036, now + 0.004);
+    env.gain.exponentialRampToValueAtTime(0.0001, now + 0.068);
 
     const wetSend = ctx.createGain();
-    wetSend.gain.setValueAtTime(0.65, now);
+    wetSend.gain.setValueAtTime(0.7, now);
 
     osc.connect(env);
     env.connect(this.cueMasterGain ?? ctx.destination);
@@ -949,11 +998,149 @@ export class SoundscapeEngine {
     wetSend.connect(this.reverbBus);
 
     osc.start(now);
-    osc.stop(now + 0.16);
+    osc.stop(now + 0.08);
+
+    // Subtle secondary micro-splash foam burst
+    if (this.noiseBuffer) {
+      const splash = ctx.createBufferSource();
+      splash.buffer = this.noiseBuffer;
+      const bp = ctx.createBiquadFilter();
+      bp.type = "bandpass";
+      bp.frequency.setValueAtTime(3200 + Math.random() * 600, now);
+      bp.Q.setValueAtTime(1.8, now);
+
+      const sEnv = ctx.createGain();
+      sEnv.gain.setValueAtTime(0.0001, now);
+      sEnv.gain.linearRampToValueAtTime(0.022, now + 0.003);
+      sEnv.gain.exponentialRampToValueAtTime(0.0001, now + 0.032);
+
+      splash.connect(bp);
+      bp.connect(sEnv);
+      sEnv.connect(this.cueMasterGain ?? ctx.destination);
+      sEnv.connect(wetSend);
+      splash.start(now);
+      splash.stop(now + 0.04);
+    }
 
     window.setTimeout(() => {
       wetSend.disconnect();
-    }, 300);
+    }, 280);
+  }
+
+  /**
+   * Tactile acoustic UI click cue modeled after dampened teakwood/sandstone
+   * with a delicate cast-bronze shimmer on primary calls-to-action.
+   */
+  public playUiClickCue(
+    variant: UiClickVariant = "soft",
+    volumeOverride?: number
+  ): void {
+    if (this.isDisposed || this.isHidden) return;
+    const nowMs = performance.now();
+    if (nowMs - this.lastUiClickAt < 45) return;
+    this.lastUiClickAt = nowMs;
+
+    const ctx = this.ensureGraph();
+    if (!ctx || !this.cueMasterGain) return;
+
+    if (this.uiClickSuspendTimer !== null) {
+      window.clearTimeout(this.uiClickSuspendTimer);
+      this.uiClickSuspendTimer = null;
+    }
+
+    const triggerCue = () => {
+      if (this.isDisposed || !this.ctx || !this.cueMasterGain) return;
+      const c = this.ctx;
+      const now = c.currentTime;
+      const clickVol = clamp01(volumeOverride ?? this.volume);
+      if (!this.isPlaying) {
+        this.masterGain?.gain.setTargetAtTime(clickVol, now, 0.008);
+      }
+
+      const clickBus = c.createGain();
+      clickBus.gain.setValueAtTime(1.0, now);
+      clickBus.connect(this.cueMasterGain);
+
+      // 1. Acoustic body resonance (sandstone / teakwood tap)
+      const bodyOsc = c.createOscillator();
+      bodyOsc.type = "triangle";
+      const startHz = variant === "nav" ? 360 : variant === "primary" ? 290 : 250;
+      const endHz = variant === "nav" ? 135 : 95;
+      bodyOsc.frequency.setValueAtTime(startHz, now);
+      bodyOsc.frequency.exponentialRampToValueAtTime(endHz, now + 0.016);
+
+      const bodyEnv = c.createGain();
+      const bodyAmp = variant === "primary" ? 0.085 : 0.068;
+      bodyEnv.gain.setValueAtTime(0.0001, now);
+      bodyEnv.gain.linearRampToValueAtTime(bodyAmp, now + 0.0015);
+      bodyEnv.gain.exponentialRampToValueAtTime(0.0001, now + 0.022);
+
+      bodyOsc.connect(bodyEnv);
+      bodyEnv.connect(clickBus);
+      bodyOsc.start(now);
+      bodyOsc.stop(now + 0.028);
+
+      // 2. Crisp finger-contact transient (2ms filtered noise burst)
+      if (this.noiseBuffer) {
+        const tick = c.createBufferSource();
+        tick.buffer = this.noiseBuffer;
+        const bp = c.createBiquadFilter();
+        bp.type = "bandpass";
+        bp.frequency.setValueAtTime(variant === "nav" ? 2650 : 1950, now);
+        bp.Q.setValueAtTime(1.9, now);
+
+        const tEnv = c.createGain();
+        tEnv.gain.setValueAtTime(0.0001, now);
+        tEnv.gain.linearRampToValueAtTime(0.065, now + 0.001);
+        tEnv.gain.exponentialRampToValueAtTime(0.0001, now + 0.011);
+
+        tick.connect(bp);
+        bp.connect(tEnv);
+        tEnv.connect(clickBus);
+        tick.start(now);
+        tick.stop(now + 0.015);
+      }
+
+      // 3. Delicate kansa bronze harmonic shimmer for primary actions
+      if (variant === "primary") {
+        const chimeOsc = c.createOscillator();
+        chimeOsc.type = "sine";
+        chimeOsc.frequency.setValueAtTime(1046.5, now);
+        const chimeEnv = c.createGain();
+        chimeEnv.gain.setValueAtTime(0.0001, now);
+        chimeEnv.gain.linearRampToValueAtTime(0.022, now + 0.004);
+        chimeEnv.gain.exponentialRampToValueAtTime(0.0001, now + 0.16);
+        chimeOsc.connect(chimeEnv);
+        chimeEnv.connect(clickBus);
+        if (this.reverbBus) {
+          const wet = c.createGain();
+          wet.gain.setValueAtTime(0.35, now);
+          chimeEnv.connect(wet);
+          wet.connect(this.reverbBus);
+          window.setTimeout(() => wet.disconnect(), 260);
+        }
+        chimeOsc.start(now);
+        chimeOsc.stop(now + 0.18);
+      }
+
+      window.setTimeout(() => {
+        clickBus.disconnect();
+      }, 240);
+
+      if (!this.isPlaying) {
+        this.uiClickSuspendTimer = window.setTimeout(() => {
+          if (!this.isPlaying && this.ctx?.state === "running") {
+            this.ctx.suspend().catch(() => {});
+          }
+        }, 320);
+      }
+    };
+
+    if (ctx.state === "suspended") {
+      void ctx.resume().then(triggerCue).catch(() => {});
+    } else {
+      triggerCue();
+    }
   }
 
   /**
@@ -1211,11 +1398,16 @@ export class SoundscapeEngine {
       window.clearTimeout(this.suspendTimer);
       this.suspendTimer = null;
     }
+    if (this.uiClickSuspendTimer !== null) {
+      window.clearTimeout(this.uiClickSuspendTimer);
+      this.uiClickSuspendTimer = null;
+    }
 
     try {
       this.riverSource?.stop();
       this.riverDeepLfo?.stop();
       this.riverLapLfo?.stop();
+      this.riverFoamLfo?.stop();
       this.droneLfo?.stop();
       this.droneOscs.forEach((osc) => osc.stop());
     } catch {

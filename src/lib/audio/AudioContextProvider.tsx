@@ -16,6 +16,7 @@ import {
   sampleAudioWeightsAtPhase,
   SoundscapeEngine,
   type AudioMixWeights,
+  type UiClickVariant,
 } from "./SoundscapeEngine";
 
 const AUDIO_VOLUME_STORAGE_KEY = "simhastha2027_audio_volume";
@@ -33,6 +34,7 @@ interface AudioContextValue {
   playDiyaOfferingCue: () => void;
   playWaterDropletCue: () => void;
   playRemoteDiyaCue: () => void;
+  playUiClickCue: (variant?: UiClickVariant) => void;
   updateListenerTransform: (
     px: number,
     py: number,
@@ -59,6 +61,7 @@ const AudioProviderContext = createContext<AudioContextValue>({
   playDiyaOfferingCue: () => {},
   playWaterDropletCue: () => {},
   playRemoteDiyaCue: () => {},
+  playUiClickCue: () => {},
   updateListenerTransform: () => {},
   resetListenerToNeutral: () => {},
 });
@@ -231,6 +234,59 @@ export function AudioContextProvider({
     engineRef.current?.playRemoteDiyaCue();
   }, []);
 
+  const playUiClickCue = useCallback(
+    (variant: UiClickVariant = "soft") => {
+      if (explicitlyMutedRef.current) return;
+      const engine = getOrCreateEngine();
+      const clickVol = isPlayingRef.current
+        ? Math.min(0.65, volumeRef.current)
+        : Math.min(0.45, volumeRef.current * 0.68);
+      engine.playUiClickCue(variant, clickVol);
+    },
+    [getOrCreateEngine]
+  );
+
+  // Subtle global acoustic click feedback on interactive buttons, tabs, and nav links
+  useEffect(() => {
+    const onPointerDown = (e: PointerEvent) => {
+      if (e.button !== 0 || explicitlyMutedRef.current) return;
+      const target = e.target as HTMLElement | null;
+      const interactive = target?.closest(
+        'button, a[href], [role="button"], [role="tab"]'
+      ) as HTMLElement | null;
+      if (!interactive) return;
+      if (
+        interactive.hasAttribute("disabled") ||
+        interactive.getAttribute("aria-disabled") === "true" ||
+        interactive.dataset.audioSilent === "true"
+      ) {
+        return;
+      }
+
+      const explicitVariant = interactive.dataset.audioCue as
+        | UiClickVariant
+        | undefined;
+      let variant: UiClickVariant = explicitVariant ?? "soft";
+      if (!explicitVariant) {
+        if (interactive.closest("header, nav")) {
+          variant = "nav";
+        } else if (
+          interactive.className.includes("from-amber") ||
+          interactive.className.includes("bg-saffron")
+        ) {
+          variant = "primary";
+        }
+      }
+      playUiClickCue(variant);
+    };
+
+    document.addEventListener("pointerdown", onPointerDown, { capture: true });
+    return () =>
+      document.removeEventListener("pointerdown", onPointerDown, {
+        capture: true,
+      });
+  }, [playUiClickCue]);
+
   const updateListenerTransform = useCallback(
     (
       px: number,
@@ -302,6 +358,7 @@ export function AudioContextProvider({
       playDiyaOfferingCue,
       playWaterDropletCue,
       playRemoteDiyaCue,
+      playUiClickCue,
       updateListenerTransform,
       resetListenerToNeutral,
     }),
@@ -317,6 +374,7 @@ export function AudioContextProvider({
       playDiyaOfferingCue,
       playWaterDropletCue,
       playRemoteDiyaCue,
+      playUiClickCue,
       updateListenerTransform,
       resetListenerToNeutral,
     ]
