@@ -6,6 +6,18 @@ A multilingual, scroll-driven 3D cultural web portal for **Simhastha Kumbh 2027*
 
 ---
 
+## See the project
+
+![Five original project captures showing the riverfront, temple story, valley, calendar and mobile layout](docs/images/project-tour.gif)
+
+The 12-second preview uses genuine repository screenshots. It is an annotated stills tour, not a live screen recording.
+
+[Engineering case study](docs/CASE-STUDY.md) · [Original screenshot gallery](#screenshots) · [Local setup](#installation--local-development)
+
+This project is an independent cultural and information portal, not an official organizer or a source of live safety instructions. Check organizers for current dates, traffic restrictions and emergency instructions.
+
+---
+
 ## Project Overview
 
 Simhastha Kumbh 2027 brings together a real-time 3D Godavari riverfront and Sahyadri valley scene with practical pilgrim planning tools—including the official 2026–2028 Snan dates, ghat & heritage exploration, accessibility-first **Lite Mode**, and multilingual support across `en`, `hi`, and `mr`.
