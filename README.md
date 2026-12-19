@@ -10,6 +10,8 @@ A multilingual, scroll-driven 3D cultural web portal for **Simhastha Kumbh 2027*
 
 ![Five original project captures showing the riverfront, temple story, valley, calendar and mobile layout](docs/images/project-tour.gif)
 
+[Download the MP4 preview](docs/images/project-tour.mp4)
+
 The 12-second preview uses genuine repository screenshots. It is an annotated stills tour, not a live screen recording.
 
 [Engineering case study](docs/CASE-STUDY.md) · [Original screenshot gallery](#screenshots) · [Local setup](#installation--local-development)
