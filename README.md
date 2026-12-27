@@ -236,3 +236,12 @@ This is an **independent cultural and software engineering showcase** created fo
 ## License
 
 **Pending Maintainer Approval:** No open-source software license has been selected for this repository yet. All rights remain reserved by the author until a license is explicitly chosen and added.
+
+
+## Corporate technical portfolio
+
+New professional portfolio report and editable animated presentation. Original implementation and earlier evidence remain unchanged.
+
+- [PDF report (7 pages)](Documentation/Corporate_Portfolio/Simhastha-Kumbh-2027_Corporate_Engineering_Report.pdf)
+- [PowerPoint (8 slides, native Fade)](Documentation/Corporate_Portfolio/Simhastha-Kumbh-2027_Corporate_Engineering_Presentation.pptx)
+- [Portfolio evidence index and checksums](Documentation/Corporate_Portfolio/README.md)
