@@ -11,9 +11,13 @@ import {
 import { buildGroundedSaarthiResponse } from "@/lib/saarthi/groundedResponder";
 
 export async function POST(request: NextRequest) {
+  let rawBody: unknown;
   try {
-    const rawBody = await request.json();
-    const parsedReq = SaarthiRequestSchema.safeParse(rawBody);
+    rawBody = await request.json();
+  } catch {
+    return NextResponse.json({ error: "Invalid request payload" }, { status: 400 });
+  }
+  const parsedReq = SaarthiRequestSchema.safeParse(rawBody);
     if (!parsedReq.success) {
       return NextResponse.json(
         { error: "Invalid request payload" },
@@ -21,7 +25,8 @@ export async function POST(request: NextRequest) {
       );
     }
 
-    const { query, locale } = parsedReq.data;
+  const { query, locale } = parsedReq.data;
+  try {
     const apiKey = process.env.GEMINI_API_KEY;
 
     if (!apiKey) {
@@ -67,6 +72,7 @@ Akhadas: ${JSON.stringify(akhadas)}`;
       `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=${encodeURIComponent(apiKey)}`,
       {
         method: "POST",
+        signal: AbortSignal.timeout(5000),
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           contents: [
@@ -102,6 +108,6 @@ Akhadas: ${JSON.stringify(akhadas)}`;
 
     return NextResponse.json(validated.data);
   } catch {
-    return NextResponse.json(buildGroundedSaarthiResponse("help", "en"));
+    return NextResponse.json(buildGroundedSaarthiResponse(query, locale));
   }
 }
