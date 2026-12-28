@@ -245,3 +245,11 @@ New professional portfolio report and editable animated presentation. Original i
 - [PDF report (7 pages)](Documentation/Corporate_Portfolio/Simhastha-Kumbh-2027_Corporate_Engineering_Report.pdf)
 - [PowerPoint (8 slides, native Fade)](Documentation/Corporate_Portfolio/Simhastha-Kumbh-2027_Corporate_Engineering_Presentation.pptx)
 - [Portfolio evidence index and checksums](Documentation/Corporate_Portfolio/README.md)
+
+
+## Reproduction reference index
+
+Node build candidate; verify authoritative data independently.
+
+- Project-specific technical documentation: [Documentation/Industrial_SOP/Simhastha_Kumbh_2027_README_SOP.md](https://github.com/iamprince3/Simhastha-Kumbh-2027/blob/e18b901229f431b3ea455902fc5c26fbc292e2e1/Documentation/Industrial_SOP/Simhastha_Kumbh_2027_README_SOP.md)
+- Dependency/installation manifest: [package-lock.json](https://github.com/iamprince3/Simhastha-Kumbh-2027/blob/e18b901229f431b3ea455902fc5c26fbc292e2e1/package-lock.json)
